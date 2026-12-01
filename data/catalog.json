@@ -1,0 +1,1267 @@
+{
+ "levels": [
+  {
+   "id": "universite",
+   "title": "Université"
+  },
+  {
+   "id": "technique",
+   "title": "Technique"
+  }
+ ],
+ "courses": [
+  {
+   "id": "algo",
+   "level": "universite",
+   "title": "Algorithmique",
+   "chapters": [
+    {
+     "title": "Supports",
+     "resources": [
+      {
+       "id": "algo-1",
+       "title": "Support 1",
+       "url": "supports/algo1.pdf"
+      },
+      {
+       "id": "algo-2",
+       "title": "Support 2",
+       "url": "supports/algo2.pdf"
+      },
+      {
+       "id": "algo-3",
+       "title": "Support 3",
+       "url": "supports/algo3.pdf"
+      },
+      {
+       "id": "algo-4",
+       "title": "Support 4",
+       "url": "supports/algo4.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ev-mob",
+   "level": "universite",
+   "title": "Environnement mobile",
+   "chapters": [
+    {
+     "title": "Supports",
+     "resources": [
+      {
+       "id": "ev-mob-1",
+       "title": "Support 1",
+       "url": "supports/ev-mob1.pdf"
+      },
+      {
+       "id": "ev-mob-2",
+       "title": "Support 2",
+       "url": "supports/ev-mob2.pdf"
+      },
+      {
+       "id": "ev-mob-3",
+       "title": "Support 3",
+       "url": "supports/ev-mob3.pdf"
+      },
+      {
+       "id": "ev-mob-4",
+       "title": "Support 4",
+       "url": "supports/ev-mob4.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "html",
+   "level": "universite",
+   "title": "HTML / CSS",
+   "chapters": [
+    {
+     "title": "Supports",
+     "resources": [
+      {
+       "id": "html-1",
+       "title": "Support 1",
+       "url": "supports/html1.pdf"
+      },
+      {
+       "id": "html-2",
+       "title": "Support 2",
+       "url": "supports/html2.pdf"
+      },
+      {
+       "id": "html-3",
+       "title": "Support 3",
+       "url": "supports/html3.pdf"
+      },
+      {
+       "id": "html-4",
+       "title": "Support 4",
+       "url": "supports/html4.pdf"
+      },
+      {
+       "id": "html-5",
+       "title": "Support 5",
+       "url": "supports/html5.pdf"
+      },
+      {
+       "id": "html-6",
+       "title": "Support 6",
+       "url": "supports/html6.pdf"
+      },
+      {
+       "id": "html-7",
+       "title": "Support 7",
+       "url": "supports/html7.pdf"
+      },
+      {
+       "id": "html-8",
+       "title": "Support 8",
+       "url": "supports/html8.pdf"
+      },
+      {
+       "id": "html-9",
+       "title": "Support 9",
+       "url": "supports/html9.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "js",
+   "level": "universite",
+   "title": "JavaScript",
+   "chapters": [
+    {
+     "title": "Supports",
+     "resources": [
+      {
+       "id": "js-1",
+       "title": "Support 1",
+       "url": "supports/js1.pdf"
+      },
+      {
+       "id": "js-2",
+       "title": "Support 2",
+       "url": "supports/js2.pdf"
+      },
+      {
+       "id": "js-3",
+       "title": "Support 3",
+       "url": "supports/js3.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leadership",
+   "level": "universite",
+   "title": "Leadership",
+   "chapters": [
+    {
+     "title": "Supports",
+     "resources": [
+      {
+       "id": "leadership-1",
+       "title": "Support 1",
+       "url": "supports/js1.pdf"
+      },
+      {
+       "id": "leadership-2",
+       "title": "Support 2",
+       "url": "supports/js2.pdf"
+      },
+      {
+       "id": "leadership-3",
+       "title": "Support 3",
+       "url": "supports/js3.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mobil-dev",
+   "level": "universite",
+   "title": "Développement mobile",
+   "chapters": [
+    {
+     "title": "Supports",
+     "resources": [
+      {
+       "id": "mobil-dev-1",
+       "title": "Support 1",
+       "url": "supports/dev-mob1.pdf"
+      },
+      {
+       "id": "mobil-dev-2",
+       "title": "Support 2",
+       "url": "supports/dev-mob2.pdf"
+      },
+      {
+       "id": "mobil-dev-3",
+       "title": "Support 3",
+       "url": "supports/dev-mob3.pdf"
+      },
+      {
+       "id": "mobil-dev-4",
+       "title": "Support 4",
+       "url": "supports/dev-mob4.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "programmation",
+   "level": "universite",
+   "title": "Programmation",
+   "chapters": [
+    {
+     "title": "Supports",
+     "resources": [
+      {
+       "id": "programmation-1",
+       "title": "Support 1",
+       "url": "supports/js1.pdf"
+      },
+      {
+       "id": "programmation-2",
+       "title": "Support 2",
+       "url": "supports/js2.pdf"
+      },
+      {
+       "id": "programmation-3",
+       "title": "Support 3",
+       "url": "supports/js3.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reseau",
+   "level": "universite",
+   "title": "Réseaux",
+   "chapters": [
+    {
+     "title": "Supports",
+     "resources": [
+      {
+       "id": "reseau-1",
+       "title": "Support 1",
+       "url": "supports/reseau1.pdf"
+      },
+      {
+       "id": "reseau-2",
+       "title": "Support 2",
+       "url": "supports/reseau2.pdf"
+      },
+      {
+       "id": "reseau-3",
+       "title": "Support 3",
+       "url": "supports/reseau3.pdf"
+      },
+      {
+       "id": "reseau-4",
+       "title": "Support 4",
+       "url": "supports/reseau4.pdf"
+      },
+      {
+       "id": "reseau-5",
+       "title": "Support 5",
+       "url": "supports/reseau5.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "web",
+   "level": "universite",
+   "title": "Introduction au Web",
+   "chapters": [
+    {
+     "title": "Supports",
+     "resources": [
+      {
+       "id": "web-1",
+       "title": "Support 1",
+       "url": "supports/dweb1.pdf"
+      },
+      {
+       "id": "web-2",
+       "title": "Support 2",
+       "url": "supports/dweb2.pdf"
+      },
+      {
+       "id": "web-3",
+       "title": "Support 3",
+       "url": "supports/dweb3.pdf"
+      },
+      {
+       "id": "web-4",
+       "title": "Support 4",
+       "url": "supports/dweb4.pdf"
+      },
+      {
+       "id": "web-5",
+       "title": "Support 5",
+       "url": "supports/dweb5.pdf"
+      },
+      {
+       "id": "web-6",
+       "title": "Support 6",
+       "url": "supports/dweb6.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anglais",
+   "level": "technique",
+   "title": "Anglais technique",
+   "image": "electro-meca/cours/anglais/assets/187.png",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "anglais-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/anglais/chapitre_0/ressources/103799.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "anglais-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/anglais/chapitre_1/ressources/103801.pdf"
+      },
+      {
+       "id": "anglais-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/anglais/chapitre_1/ressources/103803.pdf"
+      },
+      {
+       "id": "anglais-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/anglais/chapitre_1/ressources/103805.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "anglais-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/anglais/chapitre_2/ressources/103807.pdf"
+      },
+      {
+       "id": "anglais-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/anglais/chapitre_2/ressources/103809.pdf"
+      },
+      {
+       "id": "anglais-2-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/anglais/chapitre_2/ressources/121259.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ase",
+   "level": "technique",
+   "title": "Atelier de sécurité électrique",
+   "image": "electro-meca/cours/ase/assets/",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "ase-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/ase/chapitre_0/ressources/103889.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "ase-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/ase/chapitre_1/ressources/103891.pdf"
+      },
+      {
+       "id": "ase-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/ase/chapitre_1/ressources/103895.pdf"
+      },
+      {
+       "id": "ase-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/ase/chapitre_1/ressources/103899.pdf"
+      },
+      {
+       "id": "ase-1-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/ase/chapitre_1/ressources/103901.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "automatisme",
+   "level": "technique",
+   "title": "Automatisme",
+   "image": "electro-meca/cours/automatisme/assets/",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "automatisme-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/automatisme/chapitre_0/ressources/103667.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "automatisme-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/automatisme/chapitre_1/ressources/103669.pdf"
+      },
+      {
+       "id": "automatisme-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/automatisme/chapitre_1/ressources/103671.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chimie",
+   "level": "technique",
+   "title": "Chimie",
+   "image": "electro-meca/cours/chimie/assets/185.png",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "chimie-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/chimie/chapitre_0/ressources/103771.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "chimie-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/chimie/chapitre_1/ressources/103773.pdf"
+      },
+      {
+       "id": "chimie-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/chimie/chapitre_1/ressources/103779.pdf"
+      },
+      {
+       "id": "chimie-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121263.pdf"
+      },
+      {
+       "id": "chimie-1-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121267.pdf"
+      },
+      {
+       "id": "chimie-1-5",
+       "title": "Document 5",
+       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121279.pdf"
+      },
+      {
+       "id": "chimie-1-6",
+       "title": "Document 6",
+       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121283.pdf"
+      },
+      {
+       "id": "chimie-1-7",
+       "title": "Document 7",
+       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121287.pdf"
+      },
+      {
+       "id": "chimie-1-8",
+       "title": "Document 8",
+       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121291.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "chimie-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/chimie/chapitre_2/ressources/121295.pdf"
+      },
+      {
+       "id": "chimie-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/chimie/chapitre_2/ressources/121299.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cons",
+   "level": "technique",
+   "title": "Construction mécanique",
+   "image": "electro-meca/cours/cons/assets/182.png",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "cons-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/cons/chapitre_0/ressources/103677.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "cons-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/cons/chapitre_1/ressources/103679.pdf"
+      },
+      {
+       "id": "cons-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/cons/chapitre_1/ressources/103681.pdf"
+      },
+      {
+       "id": "cons-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/cons/chapitre_1/ressources/103685.pdf"
+      },
+      {
+       "id": "cons-1-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/cons/chapitre_1/ressources/103687.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "cons-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/cons/chapitre_2/ressources/103689.pdf"
+      },
+      {
+       "id": "cons-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/cons/chapitre_2/ressources/103691.pdf"
+      },
+      {
+       "id": "cons-2-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/cons/chapitre_2/ressources/103693.pdf"
+      },
+      {
+       "id": "cons-2-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/cons/chapitre_2/ressources/103695.pdf"
+      },
+      {
+       "id": "cons-2-5",
+       "title": "Document 5",
+       "url": "electro-meca/cours/cons/chapitre_2/ressources/103697.pdf"
+      },
+      {
+       "id": "cons-2-6",
+       "title": "Document 6",
+       "url": "electro-meca/cours/cons/chapitre_2/ressources/103699.pdf"
+      },
+      {
+       "id": "cons-2-7",
+       "title": "Document 7",
+       "url": "electro-meca/cours/cons/chapitre_2/ressources/103701.pdf"
+      },
+      {
+       "id": "cons-2-8",
+       "title": "Document 8",
+       "url": "electro-meca/cours/cons/chapitre_2/ressources/103703.pdf"
+      },
+      {
+       "id": "cons-2-9",
+       "title": "Document 9",
+       "url": "electro-meca/cours/cons/chapitre_2/ressources/103707.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electronique",
+   "level": "technique",
+   "title": "Électronique",
+   "image": "electro-meca/cours/electronique/assets/",
+   "chapters": [
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "electronique-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/electronique/chapitre_1/ressources/103621.pdf"
+      },
+      {
+       "id": "electronique-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/electronique/chapitre_1/ressources/103623.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "electronique-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/electronique/chapitre_2/ressources/103625.pdf"
+      },
+      {
+       "id": "electronique-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/electronique/chapitre_2/ressources/103627.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electrotec",
+   "level": "technique",
+   "title": "Électrotechnique",
+   "image": "electro-meca/cours/electrotec/assets/177.png",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "electrotec-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/electrotec/chapitre_0/ressources/103528.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "electrotec-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103530.pdf"
+      },
+      {
+       "id": "electrotec-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103532.pdf"
+      },
+      {
+       "id": "electrotec-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103534.pdf"
+      },
+      {
+       "id": "electrotec-1-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103538.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "electrotec-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103540.pdf"
+      },
+      {
+       "id": "electrotec-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103546.pdf"
+      },
+      {
+       "id": "electrotec-2-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103548.pdf"
+      },
+      {
+       "id": "electrotec-2-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103550.pdf"
+      },
+      {
+       "id": "electrotec-2-5",
+       "title": "Document 5",
+       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103552.pdf"
+      },
+      {
+       "id": "electrotec-2-6",
+       "title": "Document 6",
+       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103556.pdf"
+      },
+      {
+       "id": "electrotec-2-7",
+       "title": "Document 7",
+       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103558.pdf"
+      },
+      {
+       "id": "electrotec-2-8",
+       "title": "Document 8",
+       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103560.pdf"
+      },
+      {
+       "id": "electrotec-2-9",
+       "title": "Document 9",
+       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103562.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fabrique_mecanique",
+   "level": "technique",
+   "title": "Fabrication mécanique",
+   "image": "electro-meca/cours/fabrique_mecanique/assets/",
+   "chapters": [
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "fabrique_mecanique-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/fabrique_mecanique/chapitre_1/ressources/121553.pdf"
+      },
+      {
+       "id": "fabrique_mecanique-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/fabrique_mecanique/chapitre_1/ressources/121557.pdf"
+      },
+      {
+       "id": "fabrique_mecanique-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/fabrique_mecanique/chapitre_1/ressources/121561.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "informatique",
+   "level": "technique",
+   "title": "Informatique",
+   "image": "electro-meca/cours/informatique/assets/",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "informatique-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/informatique/chapitre_0/ressources/103815.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "informatique-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/informatique/chapitre_1/ressources/103817.pdf"
+      },
+      {
+       "id": "informatique-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/informatique/chapitre_1/ressources/103819.pdf"
+      },
+      {
+       "id": "informatique-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/informatique/chapitre_1/ressources/103821.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "informatique-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/informatique/chapitre_2/ressources/103823.pdf"
+      },
+      {
+       "id": "informatique-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/informatique/chapitre_2/ressources/103825.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 3",
+     "resources": [
+      {
+       "id": "informatique-3-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103827.pdf"
+      },
+      {
+       "id": "informatique-3-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103829.pdf"
+      },
+      {
+       "id": "informatique-3-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103841.pdf"
+      },
+      {
+       "id": "informatique-3-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103843.pdf"
+      },
+      {
+       "id": "informatique-3-5",
+       "title": "Document 5",
+       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103860.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "level": "technique",
+   "title": "Mathématiques",
+   "image": "electro-meca/cours/math/assets/184.png",
+   "chapters": [
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "math-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/math/chapitre_1/ressources/103757.pdf"
+      },
+      {
+       "id": "math-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/math/chapitre_1/ressources/103759.pdf"
+      },
+      {
+       "id": "math-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/math/chapitre_1/ressources/103761.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "math-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/math/chapitre_2/ressources/103763.pdf"
+      },
+      {
+       "id": "math-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/math/chapitre_2/ressources/103765.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meca_solid",
+   "level": "technique",
+   "title": "Mécanique des solides",
+   "image": "electro-meca/cours/meca_solid/assets/",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "meca_solid-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/meca_solid/chapitre_0/ressources/103713.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "meca_solid-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/meca_solid/chapitre_1/ressources/103687.pdf"
+      },
+      {
+       "id": "meca_solid-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/meca_solid/chapitre_1/ressources/103715.pdf"
+      },
+      {
+       "id": "meca_solid-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/meca_solid/chapitre_1/ressources/103717.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "meca_solid-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103721.pdf"
+      },
+      {
+       "id": "meca_solid-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103723.pdf"
+      },
+      {
+       "id": "meca_solid-2-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103725.pdf"
+      },
+      {
+       "id": "meca_solid-2-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103727.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 3",
+     "resources": [
+      {
+       "id": "meca_solid-3-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103731.pdf"
+      },
+      {
+       "id": "meca_solid-3-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103733.pdf"
+      },
+      {
+       "id": "meca_solid-3-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103735.pdf"
+      },
+      {
+       "id": "meca_solid-3-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103737.pdf"
+      },
+      {
+       "id": "meca_solid-3-5",
+       "title": "Document 5",
+       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103739.pdf"
+      },
+      {
+       "id": "meca_solid-3-6",
+       "title": "Document 6",
+       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103741.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 4",
+     "resources": [
+      {
+       "id": "meca_solid-4-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103743.pdf"
+      },
+      {
+       "id": "meca_solid-4-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103745.pdf"
+      },
+      {
+       "id": "meca_solid-4-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103747.pdf"
+      },
+      {
+       "id": "meca_solid-4-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103749.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 5",
+     "resources": [
+      {
+       "id": "meca_solid-5-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/meca_solid/chapitre_5/ressources/103751.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remise_a_niveau",
+   "level": "technique",
+   "title": "Remise à niveau",
+   "image": "electro-meca/cours/remise_a_niveau/assets/175.png",
+   "chapters": [
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "remise_a_niveau-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/remise_a_niveau/chapitre_1/ressources/103877.pdf"
+      },
+      {
+       "id": "remise_a_niveau-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/remise_a_niveau/chapitre_1/ressources/103881.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "schema",
+   "level": "technique",
+   "title": "Schémas et plans",
+   "image": "electro-meca/cours/schema/assets/180.png",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "schema-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/schema/chapitre_0/ressources/103633.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "schema-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/schema/chapitre_1/ressources/103635.pdf"
+      },
+      {
+       "id": "schema-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/schema/chapitre_1/ressources/103637.pdf"
+      },
+      {
+       "id": "schema-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/schema/chapitre_1/ressources/103639.pdf"
+      },
+      {
+       "id": "schema-1-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/schema/chapitre_1/ressources/103643.pdf"
+      },
+      {
+       "id": "schema-1-5",
+       "title": "Document 5",
+       "url": "electro-meca/cours/schema/chapitre_1/ressources/103645.pdf"
+      },
+      {
+       "id": "schema-1-6",
+       "title": "Document 6",
+       "url": "electro-meca/cours/schema/chapitre_1/ressources/103649.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "schema-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/schema/chapitre_2/ressources/103653.pdf"
+      },
+      {
+       "id": "schema-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/schema/chapitre_2/ressources/124780.pdf"
+      },
+      {
+       "id": "schema-2-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/schema/chapitre_2/ressources/124838.pdf"
+      },
+      {
+       "id": "schema-2-4",
+       "title": "Document 4",
+       "url": "electro-meca/cours/schema/chapitre_2/ressources/124842.pdf"
+      },
+      {
+       "id": "schema-2-5",
+       "title": "Document 5",
+       "url": "electro-meca/cours/schema/chapitre_2/ressources/124862.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tec",
+   "level": "technique",
+   "title": "Technologie",
+   "image": "electro-meca/cours/tec/assets/186.png",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "tec-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/tec/chapitre_0/ressources/103787.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "tec-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/tec/chapitre_1/ressources/103789.pdf"
+      },
+      {
+       "id": "tec-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/tec/chapitre_1/ressources/103791.pdf"
+      },
+      {
+       "id": "tec-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/tec/chapitre_1/ressources/103793.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theorie_de_maintenance",
+   "level": "technique",
+   "title": "Théorie de maintenance",
+   "image": "electro-meca/cours/theorie_de_maintenance/assets/",
+   "chapters": [
+    {
+     "title": "Introduction",
+     "resources": [
+      {
+       "id": "theorie_de_maintenance-0-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_0/ressources/103570.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 1",
+     "resources": [
+      {
+       "id": "theorie_de_maintenance-1-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_1/ressources/103572.pdf"
+      },
+      {
+       "id": "theorie_de_maintenance-1-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_1/ressources/103574.pdf"
+      },
+      {
+       "id": "theorie_de_maintenance-1-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_1/ressources/103576.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 2",
+     "resources": [
+      {
+       "id": "theorie_de_maintenance-2-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_2/ressources/103586.pdf"
+      },
+      {
+       "id": "theorie_de_maintenance-2-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_2/ressources/103605.pdf"
+      },
+      {
+       "id": "theorie_de_maintenance-2-3",
+       "title": "Document 3",
+       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_2/ressources/103609.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Chapitre 3",
+     "resources": [
+      {
+       "id": "theorie_de_maintenance-3-1",
+       "title": "Document 1",
+       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_3/ressources/103611.pdf"
+      },
+      {
+       "id": "theorie_de_maintenance-3-2",
+       "title": "Document 2",
+       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_3/ressources/112617.pdf"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

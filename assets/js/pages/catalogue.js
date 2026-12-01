@@ -1,0 +1,4 @@
+addEventListener('DOMContentLoaded',async()=>{const d=await catalog();let n=new URLSearchParams(location.search).get('niveau')||'';
+const draw=()=>{const q=$('#q').value.toLowerCase();$('#lv').innerHTML=[['','Tous'],...d.levels.map(l=>[l.id,l.title])].map(([i,t])=>`<button class="chip ${n==i?'on':''}" data-i="${i}">${t}</button>`).join('');
+$('#ls').innerHTML=d.courses.filter(c=>(!n||c.level==n)&&c.title.toLowerCase().includes(q)).map(card).join('')||'<p>Aucun cours trouvé.</p>'};
+$('#q').oninput=draw;$('#lv').onclick=e=>{if(e.target.dataset.i!==undefined){n=e.target.dataset.i;draw()}};draw()})

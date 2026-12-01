@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /compte.html
+Disallow: /lire.html
+Disallow: /admin.html
+Sitemap: https://ecoledigital.github.io/sitemap.xml
