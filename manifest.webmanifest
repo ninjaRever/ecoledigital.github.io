@@ -1,46 +1,46 @@
 {
- "name": "EcoleDigitale",
- "short_name": "EcoleDigitale",
- "description": "Cours, forum d’entraide et bibliothèque.",
- "lang": "fr",
- "start_url": "./index.html",
- "scope": "./",
- "display": "standalone",
- "orientation": "portrait",
- "background_color": "#f8fafc",
- "theme_color": "#4f46e5",
- "icons": [
-  {
-   "src": "assets/icons/icon-192.png",
-   "sizes": "192x192",
-   "type": "image/png",
-   "purpose": "any"
-  },
-  {
-   "src": "assets/icons/icon-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "any"
-  },
-  {
-   "src": "assets/icons/icon-maskable-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "maskable"
-  }
- ],
- "shortcuts": [
-  {
-   "name": "Cours",
-   "url": "catalogue.html"
-  },
-  {
-   "name": "Forum",
-   "url": "forum.html"
-  },
-  {
-   "name": "Bibliothèque",
-   "url": "bibliotheque.html"
-  }
- ]
+  "name": "EcoleDigitale",
+  "short_name": "EcoleDigitale",
+  "description": "Cours, forum d’entraide et bibliothèque.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Cours",
+      "url": "catalogue.html"
+    },
+    {
+      "name": "Forum",
+      "url": "forum.html"
+    },
+    {
+      "name": "Bibliothèque",
+      "url": "bibliotheque.html"
+    }
+  ]
 }
