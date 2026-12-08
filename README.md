@@ -33,3 +33,10 @@ Lisez `SECURITE.md` (checklist avant ouverture, protections en place, limites co
 
 - `apropos.html` : texte, équipe et témoignages à modifier directement dans le fichier (remplacez les témoignages par de vrais avis).
 - Réseaux sociaux : renseignez vos liens dans `SOCIAL` de `assets/js/config.js` ; les boutons n'apparaissent que pour les liens renseignés.
+
+## 6. Organiser les cours par cursus et par classe
+
+- **`data/curriculum.json`** : l'arbre des cursus (Primaire CI→CM2, Collège 6e→3e, Lycée 2nde→Terminale avec séries, Technique par filière, Université par filière et année). Ajoutez une classe, une série ou une filière en ajoutant une ligne. `planned` liste des matières « bientôt » affichées en grisé.
+- **`data/catalog.json`** : chaque cours porte un champ `where` qui dit où il apparaît, par exemple `"where":[{"cursus":"lycee","level":"tle","serie":"s1"}]` ou `[{"cursus":"universite","track":"ida","level":"l1"}]`. Sans `level` (ou `serie`), le cours est « commun à toutes les années » de la filière. Un cours peut avoir plusieurs entrées `where`.
+- Les niveaux vides affichent « Les cours arrivent bientôt » avec un bouton **Demander ce cours** : les demandes arrivent dans vos messages (panneau d'administration), ce qui vous indique quels cours publier en premier.
+- **Questions d'exercice** : le fichier `questions-ida.json` (fourni à part, à ne PAS mettre dans le dépôt car il contient les réponses) s'importe depuis l'administration > Questions > Importer (JSON).

@@ -35,10 +35,20 @@
     <div id="net" role="status">Vous êtes hors connexion : seuls les contenus déjà ouverts ou enregistrés sont
         disponibles.</div>
     <main class="w" id="main">
-        <section>
-            <h2>Catalogue des cours</h2><input id="q" placeholder="Rechercher un cours…" aria-label="Recherche">
-            <div class="bar" id="lv"></div>
-            <div class="grid" id="ls"></div>
+        <section class="cat">
+            <h1>Trouver mon cours</h1>
+            <p class="tag">Choisissez votre cursus, puis votre classe ou votre filière : vos cours s’affichent juste en
+                dessous.</p>
+            <div class="srch"><input id="q" type="search"
+                    placeholder="Rechercher un cours (ex. algorithmique, électronique)" aria-label="Rechercher un cours"
+                    autocomplete="off"></div>
+            <div id="sr" hidden></div>
+            <div id="stp">
+                <h2 class="stl">1. Mon cursus</h2>
+                <div class="grid cs" id="cs"></div>
+                <div id="st"></div>
+                <div id="rs"></div>
+            </div>
         </section>
     </main>
     <footer id="ftr"></footer>

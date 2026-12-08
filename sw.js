@@ -1,5 +1,5 @@
 // Incrémentez VERSION à chaque mise à jour du site pour renouveler le cache des visiteurs.
-const VERSION = "ed-20261206-1",
+const VERSION = "ed-20261205-3",
   DOCS = "ed-docs",
   CDN = ["cdn.jsdelivr.net", "cdnjs.cloudflare.com"];
 const SHELL = [
@@ -24,6 +24,7 @@ const SHELL = [
     "assets/js/config.js",
     "assets/js/app.js",
     "data/catalog.json",
+    "data/curriculum.json",
     "data/books.json",
     "assets/icons/icon-192.png",
     "assets/js/pages/admin.js",

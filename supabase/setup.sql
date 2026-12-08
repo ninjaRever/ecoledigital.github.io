@@ -63,7 +63,7 @@ create index if not exists topics_created on public.topics(created_at desc);
 create index if not exists replies_topic on public.replies(topic_id);
 
 -- ===== Profils, XP, exercices, classement =====
-create table if not exists public.profiles(id uuid primary key references auth.users on delete cascade,name text not null default 'Étudiant' check(char_length(name) between 1 and 60),bio text default '' check(char_length(bio)<=160),avatar text default '🎓',xp int not null default 0,streak int not null default 0,best_streak int not null default 0,last_day date,created_at timestamptz default now());
+create table if not exists public.profiles(id uuid primary key references auth.users on delete cascade,name text not null default 'Étudiant' check(char_length(name) between 1 and 60),bio text default '' check(char_length(bio)<=160),avatar text default 'c0',xp int not null default 0,streak int not null default 0,best_streak int not null default 0,last_day date,created_at timestamptz default now());
 alter table public.profiles enable row level security;
 drop policy if exists "profils publics" on public.profiles;
 create policy "profils publics" on public.profiles for select using(true);
@@ -106,6 +106,7 @@ create or replace function public.check_answer(p_id bigint,p_choice int) returns
 create or replace function public.user_stats(p_user uuid) returns json language sql security definer set search_path=public as $$ select coalesce(json_object_agg(kind,n),'{}'::json) from (select kind,count(*) n from activity where user_id=p_user group by kind) t $$;
 create or replace function public.top_week() returns table(id uuid,name text,avatar text,xp bigint) language sql security definer set search_path=public as $$ select p.id,p.name,p.avatar,sum(a.xp)::bigint from activity a join profiles p on p.id=a.user_id where a.created_at>now()-interval '7 days' group by p.id order by 4 desc limit 20 $$;
 grant execute on function public.get_quiz(text,int),public.check_answer(bigint,int),public.user_stats(uuid),public.top_week() to anon,authenticated;
+alter table public.profiles alter column avatar set default 'c0';
 create index if not exists activity_user_time on public.activity(user_id,created_at);
 create unique index if not exists questions_uq on public.questions(course_id,q);
 -- Questions d'exemple (remplacez-les par les vôtres : course_id = id du cours dans catalog.json)

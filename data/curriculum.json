@@ -1,0 +1,185 @@
+{
+  "cursus": [
+    {
+      "id": "primaire",
+      "label": "Primaire",
+      "sub": "CI au CM2",
+      "icon": "pencil",
+      "levels": [
+        {
+          "id": "ci",
+          "label": "CI"
+        },
+        {
+          "id": "cp",
+          "label": "CP"
+        },
+        {
+          "id": "ce1",
+          "label": "CE1"
+        },
+        {
+          "id": "ce2",
+          "label": "CE2"
+        },
+        {
+          "id": "cm1",
+          "label": "CM1"
+        },
+        {
+          "id": "cm2",
+          "label": "CM2"
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "label": "Collège",
+      "sub": "6e à 3e",
+      "icon": "compass",
+      "levels": [
+        {
+          "id": "6e",
+          "label": "6e"
+        },
+        {
+          "id": "5e",
+          "label": "5e"
+        },
+        {
+          "id": "4e",
+          "label": "4e"
+        },
+        {
+          "id": "3e",
+          "label": "3e"
+        }
+      ]
+    },
+    {
+      "id": "lycee",
+      "label": "Lycée",
+      "sub": "2nde, 1re et Terminale",
+      "icon": "book-open",
+      "levels": [
+        {
+          "id": "2nde",
+          "label": "2nde"
+        },
+        {
+          "id": "1ere",
+          "label": "1re",
+          "series": true
+        },
+        {
+          "id": "tle",
+          "label": "Terminale",
+          "series": true,
+          "planned": [
+            "Français",
+            "Mathématiques",
+            "Philosophie",
+            "SVT",
+            "Physique",
+            "Chimie",
+            "Anglais",
+            "Histoire",
+            "Géographie"
+          ]
+        }
+      ],
+      "series": [
+        {
+          "id": "l1",
+          "label": "L1"
+        },
+        {
+          "id": "l2",
+          "label": "L2"
+        },
+        {
+          "id": "lprime",
+          "label": "L'"
+        },
+        {
+          "id": "lar",
+          "label": "L-AR"
+        },
+        {
+          "id": "s1",
+          "label": "S1"
+        },
+        {
+          "id": "s2",
+          "label": "S2"
+        },
+        {
+          "id": "s3",
+          "label": "S3"
+        },
+        {
+          "id": "stemg",
+          "label": "STEMG"
+        },
+        {
+          "id": "g",
+          "label": "G"
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "label": "Technique",
+      "sub": "BTS et formations techniques",
+      "icon": "tool",
+      "tracks": [
+        {
+          "id": "electromecanique",
+          "label": "BTS Électromécanique"
+        },
+        {
+          "id": "mai",
+          "label": "MAI"
+        }
+      ]
+    },
+    {
+      "id": "universite",
+      "label": "Université",
+      "sub": "Licence et Master",
+      "icon": "cap",
+      "tracks": [
+        {
+          "id": "ida",
+          "label": "IDA"
+        },
+        {
+          "id": "mai",
+          "label": "MAI"
+        }
+      ],
+      "levels": [
+        {
+          "id": "l1",
+          "label": "L1"
+        },
+        {
+          "id": "l2",
+          "label": "L2"
+        },
+        {
+          "id": "l3",
+          "label": "L3"
+        },
+        {
+          "id": "m1",
+          "label": "M1"
+        },
+        {
+          "id": "m2",
+          "label": "M2"
+        }
+      ]
+    }
+  ]
+}

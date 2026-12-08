@@ -1,1267 +1,2137 @@
 {
- "levels": [
-  {
-   "id": "universite",
-   "title": "Université"
-  },
-  {
-   "id": "technique",
-   "title": "Technique"
-  }
- ],
- "courses": [
-  {
-   "id": "algo",
-   "level": "universite",
-   "title": "Algorithmique",
-   "chapters": [
+  "courses": [
     {
-     "title": "Supports",
-     "resources": [
-      {
-       "id": "algo-1",
-       "title": "Support 1",
-       "url": "supports/algo1.pdf"
-      },
-      {
-       "id": "algo-2",
-       "title": "Support 2",
-       "url": "supports/algo2.pdf"
-      },
-      {
-       "id": "algo-3",
-       "title": "Support 3",
-       "url": "supports/algo3.pdf"
-      },
-      {
-       "id": "algo-4",
-       "title": "Support 4",
-       "url": "supports/algo4.pdf"
-      }
-     ]
+      "id": "algo",
+      "title": "Algorithmique",
+      "where": [
+        {
+          "cursus": "universite",
+          "track": "ida"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : Introduction générale à l'algorithme",
+          "resources": [
+            {
+              "id": "algo-1-1",
+              "title": "Chapitre 1 : Introduction générale à l'algorithme",
+              "url": "supports/algo1.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 1 : Introduction générale à l'algorithme",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Les structures de controles",
+          "resources": [
+            {
+              "id": "algo-2-1",
+              "title": "Chapitre 2 : Les structures de controles",
+              "url": "supports/algo2.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 2 : Les structures de controles",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : Les tableaux",
+          "resources": [
+            {
+              "id": "algo-3-1",
+              "title": "Chapitre 3 : Les tableaux",
+              "url": "supports/algo3.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 3 : Les tableaux",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 4 : Les sous-programmes",
+          "resources": [
+            {
+              "id": "algo-4-1",
+              "title": "Chapitre 4 : Les sous-programmes",
+              "url": "supports/algo4.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 4 : Les sous-programmes",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ev-mob",
+      "title": "Environnement mobile",
+      "where": [
+        {
+          "cursus": "universite",
+          "track": "ida"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : Introduction aux Technologies Mobiles",
+          "resources": [
+            {
+              "id": "ev-mob-1-1",
+              "title": "Chapitre 1 : Introduction aux Technologies Mobiles",
+              "url": "supports/ev-mob1.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 1 : Introduction aux Technologies Mobiles",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Généralités sur les Technologies Mobiles",
+          "resources": [
+            {
+              "id": "ev-mob-2-1",
+              "title": "Chapitre 2 : Généralités sur les Technologies Mobiles",
+              "url": "supports/ev-mob2.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 2 : Généralités sur les Technologies Mobiles",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : Evolution des périphériques mobiles",
+          "resources": [
+            {
+              "id": "ev-mob-3-1",
+              "title": "Chapitre 3 : Evolution des périphériques mobiles",
+              "url": "supports/ev-mob3.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 3 : Evolution des périphériques mobiles",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 4 : Plateformes et Applications mobiles",
+          "resources": [
+            {
+              "id": "ev-mob-4-1",
+              "title": "Chapitre 4 : Plateformes et Applications mobiles",
+              "url": "supports/ev-mob4.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 4 : Plateformes et Applications mobiles",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "html",
+      "title": "HTML / CSS",
+      "where": [
+        {
+          "cursus": "universite",
+          "track": "ida"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : Introduction aux langages HTML et CSS",
+          "resources": [
+            {
+              "id": "html-1-1",
+              "title": "Chapitre 1 : Introduction aux langages HTML et CSS",
+              "url": "supports/html1.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 1 : Introduction aux langages HTML et CSS",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Les éléments et attributs HTML",
+          "resources": [
+            {
+              "id": "html-2-1",
+              "title": "Chapitre 2 : Les éléments et attributs HTML",
+              "url": "supports/html2.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 2 : Les éléments et attributs HTML",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : Jeux de caractères, symboles et métadonnées",
+          "resources": [
+            {
+              "id": "html-3-1",
+              "title": "Chapitre 3 : Jeux de caractères, symboles et métadonnées",
+              "url": "supports/html3.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 3 : Jeux de caractères, symboles et métadonnées",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 4 : Les styles et couleurs en HTML",
+          "resources": [
+            {
+              "id": "html-4-1",
+              "title": "Chapitre 4 : Les styles et couleurs en HTML",
+              "url": "supports/html4.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 4 : Les styles et couleurs en HTML",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 5 : Les feuilles de styles CSS",
+          "resources": [
+            {
+              "id": "html-5-1",
+              "title": "Chapitre 5 : Les feuilles de styles CSS",
+              "url": "supports/html5.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 5 : Les feuilles de styles CSS",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 6 : Les éléments multimédias en html",
+          "resources": [
+            {
+              "id": "html-6-1",
+              "title": "Chapitre 6 : Les éléments multimédias en html",
+              "url": "supports/html6.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 6 : Les éléments multimédias en html",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 7 : Les tableaux et les listes",
+          "resources": [
+            {
+              "id": "html-7-1",
+              "title": "Chapitre 7 : Les tableaux et les listes",
+              "url": "supports/html7.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 7 : Les tableaux et les listes",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 8 : La mise en page en HTML",
+          "resources": [
+            {
+              "id": "html-8-1",
+              "title": "Chapitre 8 : La mise en page en HTML",
+              "url": "supports/html8.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 8 : La mise en page en HTML",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 9 : Les formulaires en HTML",
+          "resources": [
+            {
+              "id": "html-9-1",
+              "title": "Chapitre 9 : Les formulaires en HTML",
+              "url": "supports/html9.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 9 : Les formulaires en HTML",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "js",
+      "title": "JavaScript",
+      "where": [
+        {
+          "cursus": "universite",
+          "track": "ida"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : Le langage JavaScript",
+          "resources": [
+            {
+              "id": "js-1-1",
+              "title": "Chapitre 1 : Le langage JavaScript",
+              "url": "supports/js1.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 1 : Le langage JavaScript",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Les objets, les tableaux et les fonctions",
+          "resources": [
+            {
+              "id": "js-2-1",
+              "title": "Chapitre 2 : Les objets, les tableaux et les fonctions",
+              "url": "supports/js2.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 2 : Les objets, les tableaux et les fonctions",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : JavaScript et les navigateurs",
+          "resources": [
+            {
+              "id": "js-3-1",
+              "title": "Chapitre 3 : JavaScript et les navigateurs",
+              "url": "supports/js3.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 3 : JavaScript et les navigateurs",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leadership",
+      "title": "Leadership",
+      "where": [
+        {
+          "cursus": "universite",
+          "track": "ida"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1",
+          "resources": [
+            {
+              "id": "leadership-1-1",
+              "title": "Chapitre 1",
+              "url": "supports/js1.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 1",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2",
+          "resources": [
+            {
+              "id": "leadership-2-1",
+              "title": "Chapitre 2",
+              "url": "supports/js2.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 2",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3",
+          "resources": [
+            {
+              "id": "leadership-3-1",
+              "title": "Chapitre 3",
+              "url": "supports/js3.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 3",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobil-dev",
+      "title": "Développement mobile",
+      "where": [
+        {
+          "cursus": "universite",
+          "track": "ida"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : Initiation au génie logiciel Mobile",
+          "resources": [
+            {
+              "id": "mobil-dev-1-1",
+              "title": "Chapitre 1 : Initiation au génie logiciel Mobile",
+              "url": "supports/dev-mob1.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 1 : Initiation au génie logiciel Mobile",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Android Studio - Bases",
+          "resources": [
+            {
+              "id": "mobil-dev-2-1",
+              "title": "Chapitre 2 : Android Studio - Bases",
+              "url": "supports/dev-mob2.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 2 : Android Studio - Bases",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : Notions essentielles",
+          "resources": [
+            {
+              "id": "mobil-dev-3-1",
+              "title": "Chapitre 3 : Notions essentielles",
+              "url": "supports/dev-mob3.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 3 : Notions essentielles",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 4 : Applications hybrides",
+          "resources": [
+            {
+              "id": "mobil-dev-4-1",
+              "title": "Chapitre 4 : Applications hybrides",
+              "url": "supports/dev-mob4.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 4 : Applications hybrides",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "programmation",
+      "title": "Programmation",
+      "where": [
+        {
+          "cursus": "universite",
+          "track": "ida"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : À la découverte de la programmation interactive",
+          "resources": [
+            {
+              "id": "programmation-1-1",
+              "title": "Chapitre 1 : À la découverte de la programmation interactive",
+              "url": "supports/js1.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 1 : À la découverte de la programmation interactive",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Programmer avec Scratch 2",
+          "resources": [
+            {
+              "id": "programmation-2-1",
+              "title": "Chapitre 2 : Programmer avec Scratch 2",
+              "url": "supports/js2.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 2 : Programmer avec Scratch 2",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : Atelier Scratch 2",
+          "resources": [
+            {
+              "id": "programmation-3-1",
+              "title": "Chapitre 3 : Atelier Scratch 2",
+              "url": "supports/js3.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 3 : Atelier Scratch 2",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reseau",
+      "title": "Réseau",
+      "where": [
+        {
+          "cursus": "universite",
+          "track": "ida"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : Présentation des réseaux",
+          "resources": [
+            {
+              "id": "reseau-1-1",
+              "title": "Chapitre 1 : Présentation des réseaux",
+              "url": "supports/reseau1.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 1 : Présentation des réseaux",
+              "url": "https://youtu.be/5XTrp2PlBYw"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Aspects Mathématiques des réseaux",
+          "resources": [
+            {
+              "id": "reseau-2-1",
+              "title": "Chapitre 2 : Aspects Mathématiques des réseaux",
+              "url": "supports/reseau2.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : Notions de base sur les réseaux",
+          "resources": [
+            {
+              "id": "reseau-3-1",
+              "title": "Chapitre 3 : Notions de base sur les réseaux",
+              "url": "supports/reseau3.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 4 : Médias réseau",
+          "resources": [
+            {
+              "id": "reseau-4-1",
+              "title": "Chapitre 4 : Médias réseau",
+              "url": "supports/reseau4.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 5 : Câblage de réseaux locaux et distants",
+          "resources": [
+            {
+              "id": "reseau-5-1",
+              "title": "Chapitre 5 : Câblage de réseaux locaux et distants",
+              "url": "supports/reseau5.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "web",
+      "title": "Développement Web",
+      "where": [
+        {
+          "cursus": "universite",
+          "track": "ida"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : Introduction au web",
+          "resources": [
+            {
+              "id": "web-1-1",
+              "title": "Chapitre 1 : Introduction au web",
+              "url": "supports/dweb1.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 1 : Introduction au web",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Le web et son concept",
+          "resources": [
+            {
+              "id": "web-2-1",
+              "title": "Chapitre 2 : Le web et son concept",
+              "url": "supports/dweb2.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 2 : Le web et son concept",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : Site Web et hébergement",
+          "resources": [
+            {
+              "id": "web-3-1",
+              "title": "Chapitre 3 : Site Web et hébergement",
+              "url": "supports/dweb3.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 3 : Site Web et hébergement",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 4 : Le Webmastering et les autres",
+          "resources": [
+            {
+              "id": "web-4-1",
+              "title": "Chapitre 4 : Le Webmastering et les autres",
+              "url": "supports/dweb4.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 4 : Le Webmastering et les autres",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 5 : Les langages du Web",
+          "resources": [
+            {
+              "id": "web-5-1",
+              "title": "Chapitre 5 : Les langages du Web",
+              "url": "supports/dweb5.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 5 : Les langages du Web",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 6 : Les noms de domaine",
+          "resources": [
+            {
+              "id": "web-6-1",
+              "title": "Chapitre 6 : Les noms de domaine",
+              "url": "supports/dweb6.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 6 : Les noms de domaine",
+              "url": "https://youtu.be/vbWg1iRNUIc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anglais",
+      "title": "Anglais",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "anglais-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/anglais/chapitre_0/ressources/103799.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Systems",
+          "resources": [
+            {
+              "id": "anglais-1-1",
+              "title": "I.1 : Rescue",
+              "url": "electro-meca/cours/anglais/chapitre_1/ressources/103801.pdf"
+            },
+            {
+              "id": "anglais-2-1",
+              "title": "I.2 : Transmisson",
+              "url": "electro-meca/cours/anglais/chapitre_1/ressources/103803.pdf"
+            },
+            {
+              "id": "anglais-3-1",
+              "title": "I.3 : Extracting metals",
+              "url": "electro-meca/cours/anglais/chapitre_1/ressources/103805.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : At the workplace",
+          "resources": [
+            {
+              "id": "anglais-4-1",
+              "title": "II.1 : Tools in workshop",
+              "url": "electro-meca/cours/anglais/chapitre_2/ressources/103807.pdf"
+            },
+            {
+              "id": "anglais-5-1",
+              "title": "II.2 : Manufacturing processes",
+              "url": "electro-meca/cours/anglais/chapitre_2/ressources/103809.pdf"
+            },
+            {
+              "id": "anglais-6-1",
+              "title": "II.3 : Properties of materials",
+              "url": "electro-meca/cours/anglais/chapitre_2/ressources/121259.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "II.4 : Main type of hardness",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/anglais/assets/"
+    },
+    {
+      "id": "ase",
+      "title": "Analyse des systèmes",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "ase-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/ase/chapitre_0/ressources/103889.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Protection",
+          "resources": [
+            {
+              "id": "ase-1-1",
+              "title": "I.1 : Les dangers du courant électrique",
+              "url": "electro-meca/cours/ase/chapitre_1/ressources/103891.pdf"
+            },
+            {
+              "id": "ase-2-1",
+              "title": "I.2 : Régime t.t",
+              "url": "electro-meca/cours/ase/chapitre_1/ressources/103895.pdf"
+            },
+            {
+              "id": "ase-3-1",
+              "title": "I.3 : Régime t.n",
+              "url": "electro-meca/cours/ase/chapitre_1/ressources/103899.pdf"
+            },
+            {
+              "id": "ase-4-1",
+              "title": "I.4 : Régime i.t",
+              "url": "electro-meca/cours/ase/chapitre_1/ressources/103901.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "I.1 : Les dangers du courant électrique",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.2 : Régime t.t",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.4 : Régime i.t",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/ase/assets/"
+    },
+    {
+      "id": "automatisme",
+      "title": "Automatisme",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "automatisme-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/automatisme/chapitre_0/ressources/103667.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Logique combinatoire",
+          "resources": [
+            {
+              "id": "automatisme-1-1",
+              "title": "I.1 : Systèmes de numerotation",
+              "url": "electro-meca/cours/automatisme/chapitre_1/ressources/103669.pdf"
+            },
+            {
+              "id": "automatisme-2-1",
+              "title": "I.2 : Algebre de boole",
+              "url": "electro-meca/cours/automatisme/chapitre_1/ressources/103671.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "I.1 : Systèmes de numerotation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.2 : Algebre de boole",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/automatisme/assets/"
+    },
+    {
+      "id": "chimie",
+      "title": "Chimie",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "chimie-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/chimie/chapitre_0/ressources/103771.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Chimie générale",
+          "resources": [
+            {
+              "id": "chimie-1-1",
+              "title": "I.1 : Generalite sur la chimie",
+              "url": "electro-meca/cours/chimie/chapitre_1/ressources/103773.pdf"
+            },
+            {
+              "id": "chimie-2-1",
+              "title": "I.2 : Caracteres geeraux des metaux",
+              "url": "electro-meca/cours/chimie/chapitre_1/ressources/103779.pdf"
+            },
+            {
+              "id": "chimie-3-1",
+              "title": "I.3 : Les matieres plastiques",
+              "url": "electro-meca/cours/chimie/chapitre_1/ressources/121279.pdf"
+            },
+            {
+              "id": "chimie-4-1",
+              "title": "I.4 : Présentation des matériaux",
+              "url": "electro-meca/cours/chimie/chapitre_1/ressources/121283.pdf"
+            },
+            {
+              "id": "chimie-5-1",
+              "title": "I.5 : Corrosion de metaux",
+              "url": "electro-meca/cours/chimie/chapitre_1/ressources/121287.pdf"
+            },
+            {
+              "id": "chimie-6-1",
+              "title": "I.6 : Protection des metaux",
+              "url": "electro-meca/cours/chimie/chapitre_1/ressources/121291.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Chimie des eaux",
+          "resources": [
+            {
+              "id": "chimie-7-1",
+              "title": "II.1 : Introduction a la chimie des eaux",
+              "url": "electro-meca/cours/chimie/chapitre_2/ressources/121299.pdf"
+            },
+            {
+              "id": "chimie-8-1",
+              "title": "II.2 : Equilibre calco-carboniquue",
+              "url": "electro-meca/cours/chimie/chapitre_2/ressources/121295.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Documents complémentaires",
+          "resources": [
+            {
+              "id": "chimie-x-1",
+              "title": "Document 121263",
+              "url": "electro-meca/cours/chimie/chapitre_1/ressources/121263.pdf"
+            },
+            {
+              "id": "chimie-x-2",
+              "title": "Document 121267",
+              "url": "electro-meca/cours/chimie/chapitre_1/ressources/121267.pdf"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/chimie/assets/"
+    },
+    {
+      "id": "cons",
+      "title": "Technologie de construction",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "cons-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/cons/chapitre_0/ressources/103677.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Solutions constructives",
+          "resources": [
+            {
+              "id": "cons-1-1",
+              "title": "I.1 : Tolerence et ajustements",
+              "url": "electro-meca/cours/cons/chapitre_1/ressources/103679.pdf"
+            },
+            {
+              "id": "cons-3-1",
+              "title": "I.3 : Guidage en rotation",
+              "url": "electro-meca/cours/cons/chapitre_1/ressources/103681.pdf"
+            },
+            {
+              "id": "cons-4-1",
+              "title": "I.4 : Designation des roulements",
+              "url": "electro-meca/cours/cons/chapitre_1/ressources/103685.pdf"
+            },
+            {
+              "id": "cons-5-1",
+              "title": "I.5 : Modélisation des liaisons mécaniques",
+              "url": "electro-meca/cours/cons/chapitre_1/ressources/103687.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "I.1 : Tolerence et ajustements",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.2 : Guidage en translation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.3 : Guidage en rotation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.5 : Modélisation des liaisons mécaniques",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Transmission de pissance",
+          "resources": [
+            {
+              "id": "cons-6-1",
+              "title": "II.1 : Accouplement",
+              "url": "electro-meca/cours/cons/chapitre_2/ressources/103689.pdf"
+            },
+            {
+              "id": "cons-7-1",
+              "title": "II.2 : Embrayages",
+              "url": "electro-meca/cours/cons/chapitre_2/ressources/103695.pdf"
+            },
+            {
+              "id": "cons-8-1",
+              "title": "II.3 : Freins",
+              "url": "electro-meca/cours/cons/chapitre_2/ressources/103691.pdf"
+            },
+            {
+              "id": "cons-9-1",
+              "title": "II.4 : Roues de friction",
+              "url": "electro-meca/cours/cons/chapitre_2/ressources/103697.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Transmission de puissance",
+          "resources": [
+            {
+              "id": "cons-10-1",
+              "title": "II.5 : Poulies-courroies",
+              "url": "electro-meca/cours/cons/chapitre_2/ressources/103701.pdf"
+            },
+            {
+              "id": "cons-11-1",
+              "title": "II.6 : Roues et chaines",
+              "url": "electro-meca/cours/cons/chapitre_2/ressources/103699.pdf"
+            },
+            {
+              "id": "cons-12-1",
+              "title": "II.7 : Engrenages",
+              "url": "electro-meca/cours/cons/chapitre_2/ressources/103693.pdf"
+            },
+            {
+              "id": "cons-13-1",
+              "title": "II.8 : Reducteurs et multiplicateurs de vitesse",
+              "url": "electro-meca/cours/cons/chapitre_2/ressources/103703.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Transmission de pissance",
+          "resources": [
+            {
+              "id": "cons-14-1",
+              "title": "II.9 : Variateur de vitesse",
+              "url": "electro-meca/cours/cons/chapitre_2/ressources/103707.pdf"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/cons/assets/"
+    },
+    {
+      "id": "electronique",
+      "title": "Électronique",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : Composants électroniques de base",
+          "resources": [
+            {
+              "id": "electronique-1-1",
+              "title": "I.1 : La diode a jonction pn",
+              "url": "electro-meca/cours/electronique/chapitre_1/ressources/103621.pdf"
+            },
+            {
+              "id": "electronique-2-1",
+              "title": "I.2 : La diode zener",
+              "url": "electro-meca/cours/electronique/chapitre_1/ressources/103623.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Amplificateurs électroniques",
+          "resources": [
+            {
+              "id": "electronique-3-1",
+              "title": "II.1 : Le transistor bipolaire a jonction",
+              "url": "electro-meca/cours/electronique/chapitre_2/ressources/103625.pdf"
+            },
+            {
+              "id": "electronique-4-1",
+              "title": "II.2 : Amplificateur operationnel",
+              "url": "electro-meca/cours/electronique/chapitre_2/ressources/103627.pdf"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/electronique/assets/"
+    },
+    {
+      "id": "electrotec",
+      "title": "Électrotechnique",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "electrotec-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/electrotec/chapitre_0/ressources/103528.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Machines électriques",
+          "resources": [
+            {
+              "id": "electrotec-1-1",
+              "title": "I.1 : Transformateur monophase",
+              "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103530.pdf"
+            },
+            {
+              "id": "electrotec-2-1",
+              "title": "I.2 : Transformateur triphase",
+              "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103532.pdf"
+            },
+            {
+              "id": "electrotec-3-1",
+              "title": "I.3 : Moteur assynchrone triphase",
+              "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103534.pdf"
+            },
+            {
+              "id": "electrotec-4-1",
+              "title": "I.4 : Machine synchrone",
+              "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103538.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "I.1 : Transformateur monophase",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.2 : Transformateur triphase",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Machine a courant continu",
+          "resources": [
+            {
+              "id": "electrotec-5-1",
+              "title": "II.1 : Generalite sur les machine a courant continu",
+              "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103540.pdf"
+            },
+            {
+              "id": "electrotec-6-1",
+              "title": "II.2 : Generatrice a excitation independente",
+              "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103546.pdf"
+            },
+            {
+              "id": "electrotec-7-1",
+              "title": "II.3 : Generatrice a excitation shunt",
+              "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103548.pdf"
+            },
+            {
+              "id": "electrotec-8-1",
+              "title": "II.4 : Generatrice a excitation serie",
+              "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103550.pdf"
+            },
+            {
+              "id": "electrotec-9-1",
+              "title": "II.5 : Generatrice a excitation composee",
+              "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103552.pdf"
+            },
+            {
+              "id": "electrotec-10-1",
+              "title": "II.6 : Moteur a excitation separee",
+              "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103556.pdf"
+            },
+            {
+              "id": "electrotec-11-1",
+              "title": "II.7 : Moteur a excitation shunt",
+              "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103558.pdf"
+            },
+            {
+              "id": "electrotec-12-1",
+              "title": "II.8 : Moteur a excitation serie",
+              "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103560.pdf"
+            },
+            {
+              "id": "electrotec-13-1",
+              "title": "II.9 : Moteur a excitation composee (compound)",
+              "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103562.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "II.2 : Generatrice a excitation independente",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "II.3 : Generatrice a excitation shunt",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/electrotec/assets/"
+    },
+    {
+      "id": "fabrique_mecanique",
+      "title": "Fabrication mécanique",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "I.1 : Les accouplements mécaniques permanents",
+          "resources": [],
+          "videos": [
+            {
+              "title": "I.1 : Les accouplements mécaniques permanents",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "I.2 : Presentationmodule module maintenance industrielle",
+          "resources": [],
+          "videos": [
+            {
+              "title": "I.2 : Presentationmodule module maintenance industrielle",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "I.3 : Généralités sur les proprietes des matériaux",
+          "resources": [],
+          "videos": [
+            {
+              "title": "I.3 : Généralités sur les proprietes des matériaux",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "I.4 : Gestion des interventions",
+          "resources": [
+            {
+              "id": "fabrique_mecanique-4-1",
+              "title": "I.4 : Gestion des interventions",
+              "url": "electro-meca/cours/fabrique_mecanique/chapitre_1/ressources/121553.pdf"
+            }
+          ]
+        },
+        {
+          "title": "I.5 : Les defaillances",
+          "resources": [
+            {
+              "id": "fabrique_mecanique-5-1",
+              "title": "I.5 : Les defaillances",
+              "url": "electro-meca/cours/fabrique_mecanique/chapitre_1/ressources/121557.pdf"
+            }
+          ]
+        },
+        {
+          "title": "I.6 : Fonction documentation",
+          "resources": [
+            {
+              "id": "fabrique_mecanique-6-1",
+              "title": "I.6 : Fonction documentation",
+              "url": "electro-meca/cours/fabrique_mecanique/chapitre_1/ressources/121561.pdf"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/fabrique_mecanique/assets/"
+    },
+    {
+      "id": "informatique",
+      "title": "Informatique",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "informatique-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/informatique/chapitre_0/ressources/103815.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Les composant de l'ordinateur",
+          "resources": [
+            {
+              "id": "informatique-1-1",
+              "title": "I.1 : Partie materielle de l'ordinateur",
+              "url": "electro-meca/cours/informatique/chapitre_1/ressources/103817.pdf"
+            },
+            {
+              "id": "informatique-2-1",
+              "title": "I.2 : Introduction aux systèmes d'exploitation",
+              "url": "electro-meca/cours/informatique/chapitre_1/ressources/103819.pdf"
+            },
+            {
+              "id": "informatique-3-1",
+              "title": "I.3 : Partie logicielle de l'ordinateur",
+              "url": "electro-meca/cours/informatique/chapitre_1/ressources/103821.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "I.1 : Partie materielle de l'ordinateur",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.2 : Introduction aux systèmes d'exploitation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.3 : Partie logicielle de l'ordinateur",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Initiation l'environnement de windows",
+          "resources": [
+            {
+              "id": "informatique-4-1",
+              "title": "II.1 : Mise en marche de l'ordinateur",
+              "url": "electro-meca/cours/informatique/chapitre_2/ressources/103823.pdf"
+            },
+            {
+              "id": "informatique-5-1",
+              "title": "II.2 : Naviguer dans l'environnement windows",
+              "url": "electro-meca/cours/informatique/chapitre_2/ressources/103825.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : La bureautique",
+          "resources": [
+            {
+              "id": "informatique-6-1",
+              "title": "III.1 : Word niveau 1",
+              "url": "electro-meca/cours/informatique/chapitre_3/ressources/103827.pdf"
+            },
+            {
+              "id": "informatique-7-1",
+              "title": "III.2 : Word niveau 2",
+              "url": "electro-meca/cours/informatique/chapitre_3/ressources/103829.pdf"
+            },
+            {
+              "id": "informatique-8-1",
+              "title": "III.3 : Excel niveau 1",
+              "url": "electro-meca/cours/informatique/chapitre_3/ressources/103841.pdf"
+            },
+            {
+              "id": "informatique-9-1",
+              "title": "III.4 : Excel niveau 2",
+              "url": "electro-meca/cours/informatique/chapitre_3/ressources/103843.pdf"
+            },
+            {
+              "id": "informatique-10-1",
+              "title": "III.5 : Powerpoint",
+              "url": "electro-meca/cours/informatique/chapitre_3/ressources/103860.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "III.1 : Word niveau 1",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "III.3 : Excel niveau 1",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "III.5 : Powerpoint",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/informatique/assets/"
+    },
+    {
+      "id": "math",
+      "title": "Mathématiques",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Nombres complexes",
+          "resources": [
+            {
+              "id": "math-1-1",
+              "title": "I.1 : Introduction",
+              "url": "electro-meca/cours/math/chapitre_1/ressources/103757.pdf"
+            },
+            {
+              "id": "math-2-1",
+              "title": "I.2 : Representation des nombres complexes",
+              "url": "electro-meca/cours/math/chapitre_1/ressources/103759.pdf"
+            },
+            {
+              "id": "math-3-1",
+              "title": "I.3 : Formes trigonometrique et exponentielle d'un nombre complexes",
+              "url": "electro-meca/cours/math/chapitre_1/ressources/103761.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "I.1 : Introduction",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Primitives",
+          "resources": [
+            {
+              "id": "math-4-1",
+              "title": "II.1 : Définition et ensemble des primitives",
+              "url": "electro-meca/cours/math/chapitre_2/ressources/103763.pdf"
+            },
+            {
+              "id": "math-5-1",
+              "title": "II.2 : Primitives de fonctions et formes usuelles",
+              "url": "electro-meca/cours/math/chapitre_2/ressources/103765.pdf"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/math/assets/"
+    },
+    {
+      "id": "meca_solid",
+      "title": "Mécanique du solide",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "meca_solid-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/meca_solid/chapitre_0/ressources/103713.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Modélisation",
+          "resources": [
+            {
+              "id": "meca_solid-1-1",
+              "title": "I.1 : Rappel des calcul vectoriel",
+              "url": "electro-meca/cours/meca_solid/chapitre_1/ressources/103687.pdf"
+            },
+            {
+              "id": "meca_solid-2-1",
+              "title": "I.2 : Modélisation des actions mécanique",
+              "url": "electro-meca/cours/meca_solid/chapitre_1/ressources/103715.pdf"
+            },
+            {
+              "id": "meca_solid-3-1",
+              "title": "I.3 : Modélisation des liaisons mécanique",
+              "url": "electro-meca/cours/meca_solid/chapitre_1/ressources/103717.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "I.1 : Rappel des calcul vectoriel",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.2 : Modélisation des actions mécanique",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.3 : Modélisation des liaisons mécanique",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Statique",
+          "resources": [
+            {
+              "id": "meca_solid-4-1",
+              "title": "II.1 : Principe fondamental de la statique",
+              "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103721.pdf"
+            },
+            {
+              "id": "meca_solid-5-1",
+              "title": "II.2 : Analyse des differents methodes de resolution",
+              "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103723.pdf"
+            },
+            {
+              "id": "meca_solid-6-1",
+              "title": "II.3 : Statatique des mecanisme",
+              "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103725.pdf"
+            },
+            {
+              "id": "meca_solid-7-1",
+              "title": "II.4 : Statique graphique",
+              "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103727.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "II.1 : Principe fondamental de la statique",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "II.2 : Analyse des differents methodes de resolution",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "II.3 : Statatique des mecanisme",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "II.4 : Statique graphique",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : Résistance des matériaux",
+          "resources": [
+            {
+              "id": "meca_solid-8-1",
+              "title": "III.1 : HYPOTHESES : solicitations simples, contraintes",
+              "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103731.pdf"
+            },
+            {
+              "id": "meca_solid-9-1",
+              "title": "III.2 : Extension compression simple",
+              "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103733.pdf"
+            },
+            {
+              "id": "meca_solid-10-1",
+              "title": "III.3 : Cisaillement simple",
+              "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103735.pdf"
+            },
+            {
+              "id": "meca_solid-11-1",
+              "title": "III.4 : Torsion",
+              "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103737.pdf"
+            },
+            {
+              "id": "meca_solid-12-1",
+              "title": "III.5 : Moment statique et quadrique",
+              "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103739.pdf"
+            },
+            {
+              "id": "meca_solid-13-1",
+              "title": "III.6 : Flexion plane simple",
+              "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103741.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "III.1 : HYPOTHESES : solicitations simples, contraintes",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "III.2 : Extension compression simple",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "III.3 : Cisaillement simple",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "III.4 : Torsion",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "III.5 : Moment statique et quadrique",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "III.6 : Flexion plane simple",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 4 : Cinématique",
+          "resources": [
+            {
+              "id": "meca_solid-14-1",
+              "title": "IV.1 : CINEMATIQUE : generalites et trajectoires",
+              "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103743.pdf"
+            },
+            {
+              "id": "meca_solid-15-1",
+              "title": "IV.2 : Cinématique du point",
+              "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103745.pdf"
+            },
+            {
+              "id": "meca_solid-16-1",
+              "title": "IV.3 : Composition de mouvement",
+              "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103747.pdf"
+            },
+            {
+              "id": "meca_solid-17-1",
+              "title": "IV.4 : Cinématique du graphique",
+              "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103749.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "IV.1 : CINEMATIQUE : generalites et trajectoires",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "IV.2 : Cinématique du point",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "IV.3 : Composition de mouvement",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "IV.4 : Cinématique du graphique",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 5 : Dynamique",
+          "resources": [
+            {
+              "id": "meca_solid-18-1",
+              "title": "V.1 : Dinamique-mouvement plan energique",
+              "url": "electro-meca/cours/meca_solid/chapitre_5/ressources/103751.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "V.1 : Dinamique-mouvement plan energique",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "V.2 : Les accouplements mécaniques permanents",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/meca_solid/assets/"
+    },
+    {
+      "id": "remise_a_niveau",
+      "title": "Remise à niveau",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 1 : Métrologie dimensionnelle",
+          "resources": [
+            {
+              "id": "remise_a_niveau-1-1",
+              "title": "I.1 : Le calibre a coulisse",
+              "url": "electro-meca/cours/remise_a_niveau/chapitre_1/ressources/103877.pdf"
+            },
+            {
+              "id": "remise_a_niveau-2-1",
+              "title": "I.2 : Le micrometre",
+              "url": "electro-meca/cours/remise_a_niveau/chapitre_1/ressources/103881.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "I.1 : Le calibre a coulisse",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.2 : Le micrometre",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Usinage des operation elementaire",
+          "resources": [],
+          "videos": [
+            {
+              "title": "Chapitre 2 : Usinage des operation elementaire",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/remise_a_niveau/assets/"
+    },
+    {
+      "id": "schema",
+      "title": "Schémas",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "schema-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/schema/chapitre_0/ressources/103633.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Schéma domestiqes",
+          "resources": [
+            {
+              "id": "schema-1-1",
+              "title": "I.1 : Généralités sur les schéma électriques",
+              "url": "electro-meca/cours/schema/chapitre_1/ressources/103635.pdf"
+            },
+            {
+              "id": "schema-2-1",
+              "title": "I.2 : Étude du montage simple allumage",
+              "url": "electro-meca/cours/schema/chapitre_1/ressources/103637.pdf"
+            },
+            {
+              "id": "schema-3-1",
+              "title": "I.3 : Étude du montage double allumage",
+              "url": "electro-meca/cours/schema/chapitre_1/ressources/103639.pdf"
+            },
+            {
+              "id": "schema-4-1",
+              "title": "I.4 : Étude du montage va et vient",
+              "url": "electro-meca/cours/schema/chapitre_1/ressources/103643.pdf"
+            },
+            {
+              "id": "schema-5-1",
+              "title": "I.5 : Étude du telerupteur",
+              "url": "electro-meca/cours/schema/chapitre_1/ressources/103645.pdf"
+            },
+            {
+              "id": "schema-6-1",
+              "title": "I.6 : Étude de la minuterie",
+              "url": "electro-meca/cours/schema/chapitre_1/ressources/103649.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Demarrage des moteurs a courant alternatif",
+          "resources": [
+            {
+              "id": "schema-7-1",
+              "title": "II.1 : Demarage direct",
+              "url": "electro-meca/cours/schema/chapitre_2/ressources/103653.pdf"
+            },
+            {
+              "id": "schema-8-1",
+              "title": "II.2 : Demarrage etoile-triangle",
+              "url": "electro-meca/cours/schema/chapitre_2/ressources/124780.pdf"
+            },
+            {
+              "id": "schema-9-1",
+              "title": "II.3 : Demarrage etoile-triangle résistance",
+              "url": "electro-meca/cours/schema/chapitre_2/ressources/124838.pdf"
+            },
+            {
+              "id": "schema-10-1",
+              "title": "II.4 : Demarrage par elimination de resistances statoriques",
+              "url": "electro-meca/cours/schema/chapitre_2/ressources/124842.pdf"
+            },
+            {
+              "id": "schema-11-1",
+              "title": "II.5 : Demarrage par elimination de resistances rotoriques",
+              "url": "electro-meca/cours/schema/chapitre_2/ressources/124862.pdf"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/schema/assets/"
+    },
+    {
+      "id": "tec",
+      "title": "Français",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "tec-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/tec/chapitre_0/ressources/103787.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Technique d'expression",
+          "resources": [
+            {
+              "id": "tec-1-1",
+              "title": "I.1 : Les signes de ponctuation dans l'expression ecrite",
+              "url": "electro-meca/cours/tec/chapitre_1/ressources/103789.pdf"
+            },
+            {
+              "id": "tec-2-1",
+              "title": "I.2 : Accord des participes passes dans l'expression ecrite",
+              "url": "electro-meca/cours/tec/chapitre_1/ressources/103791.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Nombres complexes",
+          "resources": [
+            {
+              "id": "tec-3-1",
+              "title": "I.3 : Composition dans l'expression ecrite",
+              "url": "electro-meca/cours/math/chapitre_1/ressources/103761.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Documents complémentaires",
+          "resources": [
+            {
+              "id": "tec-x-1",
+              "title": "Document 103793",
+              "url": "electro-meca/cours/tec/chapitre_1/ressources/103793.pdf"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/tec/assets/"
+    },
+    {
+      "id": "theorie_de_maintenance",
+      "title": "Théorie de maintenance",
+      "where": [
+        {
+          "cursus": "technique",
+          "track": "electromecanique"
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Chapitre 0 : Présentation",
+          "resources": [
+            {
+              "id": "theorie_de_maintenance-0-1",
+              "title": "Chapitre 0 : Présentation",
+              "url": "electro-meca/cours/theorie_de_maintenance/chapitre_0/ressources/103570.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Chapitre 0 : Présentation",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 1 : Les composant de l'ordinateur",
+          "resources": [
+            {
+              "id": "theorie_de_maintenance-1-1",
+              "title": "I.1 : Introduction a la maintenance industrielle",
+              "url": "electro-meca/cours/theorie_de_maintenance/chapitre_1/ressources/103572.pdf"
+            },
+            {
+              "id": "theorie_de_maintenance-2-1",
+              "title": "I.2 : Service maintenance au sein de l'entreprise",
+              "url": "electro-meca/cours/theorie_de_maintenance/chapitre_1/ressources/103574.pdf"
+            },
+            {
+              "id": "theorie_de_maintenance-3-1",
+              "title": "I.3 : Formes de maintenance",
+              "url": "electro-meca/cours/theorie_de_maintenance/chapitre_1/ressources/103576.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "I.1 : Introduction a la maintenance industrielle",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.2 : Service maintenance au sein de l'entreprise",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "I.3 : Formes de maintenance",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 2 : Initiation l'environnement de windows",
+          "resources": [
+            {
+              "id": "theorie_de_maintenance-4-1",
+              "title": "II.1 : Methode abc ou analyse de pareto",
+              "url": "electro-meca/cours/theorie_de_maintenance/chapitre_2/ressources/103586.pdf"
+            },
+            {
+              "id": "theorie_de_maintenance-5-1",
+              "title": "II.2 : Le diagramme cause/effet ou d'ishkawa",
+              "url": "electro-meca/cours/theorie_de_maintenance/chapitre_2/ressources/103605.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "II.1 : Methode abc ou analyse de pareto",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            },
+            {
+              "title": "II.2 : Le diagramme cause/effet ou d'ishkawa",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        },
+        {
+          "title": "Chapitre 3 : La bureautique",
+          "resources": [
+            {
+              "id": "theorie_de_maintenance-6-1",
+              "title": "II.3 : Abaque de noiret",
+              "url": "electro-meca/cours/theorie_de_maintenance/chapitre_3/ressources/103611.pdf"
+            },
+            {
+              "id": "theorie_de_maintenance-7-1",
+              "title": "III.1 : INTRODUCTION AU CONCEPT FMD : fiabilite-maitenabilite-disponibilite 2",
+              "url": "electro-meca/cours/theorie_de_maintenance/chapitre_2/ressources/103609.pdf"
+            },
+            {
+              "id": "theorie_de_maintenance-8-1",
+              "title": "III.2 : INTRODUCTION AU CONCEPT FMD : fiabilite-maitenabilite-disponibilite 1",
+              "url": "electro-meca/cours/theorie_de_maintenance/chapitre_3/ressources/112617.pdf"
+            }
+          ],
+          "videos": [
+            {
+              "title": "II.3 : Abaque de noiret",
+              "url": "https://youtu.be/OhjJFOCEWpo"
+            }
+          ]
+        }
+      ],
+      "image": "electro-meca/cours/theorie_de_maintenance/assets/"
     }
-   ]
-  },
-  {
-   "id": "ev-mob",
-   "level": "universite",
-   "title": "Environnement mobile",
-   "chapters": [
-    {
-     "title": "Supports",
-     "resources": [
-      {
-       "id": "ev-mob-1",
-       "title": "Support 1",
-       "url": "supports/ev-mob1.pdf"
-      },
-      {
-       "id": "ev-mob-2",
-       "title": "Support 2",
-       "url": "supports/ev-mob2.pdf"
-      },
-      {
-       "id": "ev-mob-3",
-       "title": "Support 3",
-       "url": "supports/ev-mob3.pdf"
-      },
-      {
-       "id": "ev-mob-4",
-       "title": "Support 4",
-       "url": "supports/ev-mob4.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "html",
-   "level": "universite",
-   "title": "HTML / CSS",
-   "chapters": [
-    {
-     "title": "Supports",
-     "resources": [
-      {
-       "id": "html-1",
-       "title": "Support 1",
-       "url": "supports/html1.pdf"
-      },
-      {
-       "id": "html-2",
-       "title": "Support 2",
-       "url": "supports/html2.pdf"
-      },
-      {
-       "id": "html-3",
-       "title": "Support 3",
-       "url": "supports/html3.pdf"
-      },
-      {
-       "id": "html-4",
-       "title": "Support 4",
-       "url": "supports/html4.pdf"
-      },
-      {
-       "id": "html-5",
-       "title": "Support 5",
-       "url": "supports/html5.pdf"
-      },
-      {
-       "id": "html-6",
-       "title": "Support 6",
-       "url": "supports/html6.pdf"
-      },
-      {
-       "id": "html-7",
-       "title": "Support 7",
-       "url": "supports/html7.pdf"
-      },
-      {
-       "id": "html-8",
-       "title": "Support 8",
-       "url": "supports/html8.pdf"
-      },
-      {
-       "id": "html-9",
-       "title": "Support 9",
-       "url": "supports/html9.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "js",
-   "level": "universite",
-   "title": "JavaScript",
-   "chapters": [
-    {
-     "title": "Supports",
-     "resources": [
-      {
-       "id": "js-1",
-       "title": "Support 1",
-       "url": "supports/js1.pdf"
-      },
-      {
-       "id": "js-2",
-       "title": "Support 2",
-       "url": "supports/js2.pdf"
-      },
-      {
-       "id": "js-3",
-       "title": "Support 3",
-       "url": "supports/js3.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "leadership",
-   "level": "universite",
-   "title": "Leadership",
-   "chapters": [
-    {
-     "title": "Supports",
-     "resources": [
-      {
-       "id": "leadership-1",
-       "title": "Support 1",
-       "url": "supports/js1.pdf"
-      },
-      {
-       "id": "leadership-2",
-       "title": "Support 2",
-       "url": "supports/js2.pdf"
-      },
-      {
-       "id": "leadership-3",
-       "title": "Support 3",
-       "url": "supports/js3.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mobil-dev",
-   "level": "universite",
-   "title": "Développement mobile",
-   "chapters": [
-    {
-     "title": "Supports",
-     "resources": [
-      {
-       "id": "mobil-dev-1",
-       "title": "Support 1",
-       "url": "supports/dev-mob1.pdf"
-      },
-      {
-       "id": "mobil-dev-2",
-       "title": "Support 2",
-       "url": "supports/dev-mob2.pdf"
-      },
-      {
-       "id": "mobil-dev-3",
-       "title": "Support 3",
-       "url": "supports/dev-mob3.pdf"
-      },
-      {
-       "id": "mobil-dev-4",
-       "title": "Support 4",
-       "url": "supports/dev-mob4.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "programmation",
-   "level": "universite",
-   "title": "Programmation",
-   "chapters": [
-    {
-     "title": "Supports",
-     "resources": [
-      {
-       "id": "programmation-1",
-       "title": "Support 1",
-       "url": "supports/js1.pdf"
-      },
-      {
-       "id": "programmation-2",
-       "title": "Support 2",
-       "url": "supports/js2.pdf"
-      },
-      {
-       "id": "programmation-3",
-       "title": "Support 3",
-       "url": "supports/js3.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "reseau",
-   "level": "universite",
-   "title": "Réseaux",
-   "chapters": [
-    {
-     "title": "Supports",
-     "resources": [
-      {
-       "id": "reseau-1",
-       "title": "Support 1",
-       "url": "supports/reseau1.pdf"
-      },
-      {
-       "id": "reseau-2",
-       "title": "Support 2",
-       "url": "supports/reseau2.pdf"
-      },
-      {
-       "id": "reseau-3",
-       "title": "Support 3",
-       "url": "supports/reseau3.pdf"
-      },
-      {
-       "id": "reseau-4",
-       "title": "Support 4",
-       "url": "supports/reseau4.pdf"
-      },
-      {
-       "id": "reseau-5",
-       "title": "Support 5",
-       "url": "supports/reseau5.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "web",
-   "level": "universite",
-   "title": "Introduction au Web",
-   "chapters": [
-    {
-     "title": "Supports",
-     "resources": [
-      {
-       "id": "web-1",
-       "title": "Support 1",
-       "url": "supports/dweb1.pdf"
-      },
-      {
-       "id": "web-2",
-       "title": "Support 2",
-       "url": "supports/dweb2.pdf"
-      },
-      {
-       "id": "web-3",
-       "title": "Support 3",
-       "url": "supports/dweb3.pdf"
-      },
-      {
-       "id": "web-4",
-       "title": "Support 4",
-       "url": "supports/dweb4.pdf"
-      },
-      {
-       "id": "web-5",
-       "title": "Support 5",
-       "url": "supports/dweb5.pdf"
-      },
-      {
-       "id": "web-6",
-       "title": "Support 6",
-       "url": "supports/dweb6.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "anglais",
-   "level": "technique",
-   "title": "Anglais technique",
-   "image": "electro-meca/cours/anglais/assets/187.png",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "anglais-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/anglais/chapitre_0/ressources/103799.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "anglais-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/anglais/chapitre_1/ressources/103801.pdf"
-      },
-      {
-       "id": "anglais-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/anglais/chapitre_1/ressources/103803.pdf"
-      },
-      {
-       "id": "anglais-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/anglais/chapitre_1/ressources/103805.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "anglais-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/anglais/chapitre_2/ressources/103807.pdf"
-      },
-      {
-       "id": "anglais-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/anglais/chapitre_2/ressources/103809.pdf"
-      },
-      {
-       "id": "anglais-2-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/anglais/chapitre_2/ressources/121259.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ase",
-   "level": "technique",
-   "title": "Atelier de sécurité électrique",
-   "image": "electro-meca/cours/ase/assets/",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "ase-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/ase/chapitre_0/ressources/103889.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "ase-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/ase/chapitre_1/ressources/103891.pdf"
-      },
-      {
-       "id": "ase-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/ase/chapitre_1/ressources/103895.pdf"
-      },
-      {
-       "id": "ase-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/ase/chapitre_1/ressources/103899.pdf"
-      },
-      {
-       "id": "ase-1-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/ase/chapitre_1/ressources/103901.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "automatisme",
-   "level": "technique",
-   "title": "Automatisme",
-   "image": "electro-meca/cours/automatisme/assets/",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "automatisme-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/automatisme/chapitre_0/ressources/103667.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "automatisme-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/automatisme/chapitre_1/ressources/103669.pdf"
-      },
-      {
-       "id": "automatisme-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/automatisme/chapitre_1/ressources/103671.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "chimie",
-   "level": "technique",
-   "title": "Chimie",
-   "image": "electro-meca/cours/chimie/assets/185.png",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "chimie-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/chimie/chapitre_0/ressources/103771.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "chimie-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/chimie/chapitre_1/ressources/103773.pdf"
-      },
-      {
-       "id": "chimie-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/chimie/chapitre_1/ressources/103779.pdf"
-      },
-      {
-       "id": "chimie-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121263.pdf"
-      },
-      {
-       "id": "chimie-1-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121267.pdf"
-      },
-      {
-       "id": "chimie-1-5",
-       "title": "Document 5",
-       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121279.pdf"
-      },
-      {
-       "id": "chimie-1-6",
-       "title": "Document 6",
-       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121283.pdf"
-      },
-      {
-       "id": "chimie-1-7",
-       "title": "Document 7",
-       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121287.pdf"
-      },
-      {
-       "id": "chimie-1-8",
-       "title": "Document 8",
-       "url": "electro-meca/cours/chimie/chapitre_1/ressources/121291.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "chimie-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/chimie/chapitre_2/ressources/121295.pdf"
-      },
-      {
-       "id": "chimie-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/chimie/chapitre_2/ressources/121299.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cons",
-   "level": "technique",
-   "title": "Construction mécanique",
-   "image": "electro-meca/cours/cons/assets/182.png",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "cons-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/cons/chapitre_0/ressources/103677.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "cons-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/cons/chapitre_1/ressources/103679.pdf"
-      },
-      {
-       "id": "cons-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/cons/chapitre_1/ressources/103681.pdf"
-      },
-      {
-       "id": "cons-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/cons/chapitre_1/ressources/103685.pdf"
-      },
-      {
-       "id": "cons-1-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/cons/chapitre_1/ressources/103687.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "cons-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/cons/chapitre_2/ressources/103689.pdf"
-      },
-      {
-       "id": "cons-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/cons/chapitre_2/ressources/103691.pdf"
-      },
-      {
-       "id": "cons-2-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/cons/chapitre_2/ressources/103693.pdf"
-      },
-      {
-       "id": "cons-2-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/cons/chapitre_2/ressources/103695.pdf"
-      },
-      {
-       "id": "cons-2-5",
-       "title": "Document 5",
-       "url": "electro-meca/cours/cons/chapitre_2/ressources/103697.pdf"
-      },
-      {
-       "id": "cons-2-6",
-       "title": "Document 6",
-       "url": "electro-meca/cours/cons/chapitre_2/ressources/103699.pdf"
-      },
-      {
-       "id": "cons-2-7",
-       "title": "Document 7",
-       "url": "electro-meca/cours/cons/chapitre_2/ressources/103701.pdf"
-      },
-      {
-       "id": "cons-2-8",
-       "title": "Document 8",
-       "url": "electro-meca/cours/cons/chapitre_2/ressources/103703.pdf"
-      },
-      {
-       "id": "cons-2-9",
-       "title": "Document 9",
-       "url": "electro-meca/cours/cons/chapitre_2/ressources/103707.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "electronique",
-   "level": "technique",
-   "title": "Électronique",
-   "image": "electro-meca/cours/electronique/assets/",
-   "chapters": [
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "electronique-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/electronique/chapitre_1/ressources/103621.pdf"
-      },
-      {
-       "id": "electronique-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/electronique/chapitre_1/ressources/103623.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "electronique-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/electronique/chapitre_2/ressources/103625.pdf"
-      },
-      {
-       "id": "electronique-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/electronique/chapitre_2/ressources/103627.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "electrotec",
-   "level": "technique",
-   "title": "Électrotechnique",
-   "image": "electro-meca/cours/electrotec/assets/177.png",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "electrotec-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/electrotec/chapitre_0/ressources/103528.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "electrotec-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103530.pdf"
-      },
-      {
-       "id": "electrotec-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103532.pdf"
-      },
-      {
-       "id": "electrotec-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103534.pdf"
-      },
-      {
-       "id": "electrotec-1-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/electrotec/chapitre_1/ressources/103538.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "electrotec-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103540.pdf"
-      },
-      {
-       "id": "electrotec-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103546.pdf"
-      },
-      {
-       "id": "electrotec-2-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103548.pdf"
-      },
-      {
-       "id": "electrotec-2-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103550.pdf"
-      },
-      {
-       "id": "electrotec-2-5",
-       "title": "Document 5",
-       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103552.pdf"
-      },
-      {
-       "id": "electrotec-2-6",
-       "title": "Document 6",
-       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103556.pdf"
-      },
-      {
-       "id": "electrotec-2-7",
-       "title": "Document 7",
-       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103558.pdf"
-      },
-      {
-       "id": "electrotec-2-8",
-       "title": "Document 8",
-       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103560.pdf"
-      },
-      {
-       "id": "electrotec-2-9",
-       "title": "Document 9",
-       "url": "electro-meca/cours/electrotec/chapitre_2/ressources/103562.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fabrique_mecanique",
-   "level": "technique",
-   "title": "Fabrication mécanique",
-   "image": "electro-meca/cours/fabrique_mecanique/assets/",
-   "chapters": [
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "fabrique_mecanique-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/fabrique_mecanique/chapitre_1/ressources/121553.pdf"
-      },
-      {
-       "id": "fabrique_mecanique-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/fabrique_mecanique/chapitre_1/ressources/121557.pdf"
-      },
-      {
-       "id": "fabrique_mecanique-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/fabrique_mecanique/chapitre_1/ressources/121561.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "informatique",
-   "level": "technique",
-   "title": "Informatique",
-   "image": "electro-meca/cours/informatique/assets/",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "informatique-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/informatique/chapitre_0/ressources/103815.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "informatique-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/informatique/chapitre_1/ressources/103817.pdf"
-      },
-      {
-       "id": "informatique-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/informatique/chapitre_1/ressources/103819.pdf"
-      },
-      {
-       "id": "informatique-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/informatique/chapitre_1/ressources/103821.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "informatique-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/informatique/chapitre_2/ressources/103823.pdf"
-      },
-      {
-       "id": "informatique-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/informatique/chapitre_2/ressources/103825.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 3",
-     "resources": [
-      {
-       "id": "informatique-3-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103827.pdf"
-      },
-      {
-       "id": "informatique-3-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103829.pdf"
-      },
-      {
-       "id": "informatique-3-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103841.pdf"
-      },
-      {
-       "id": "informatique-3-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103843.pdf"
-      },
-      {
-       "id": "informatique-3-5",
-       "title": "Document 5",
-       "url": "electro-meca/cours/informatique/chapitre_3/ressources/103860.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "math",
-   "level": "technique",
-   "title": "Mathématiques",
-   "image": "electro-meca/cours/math/assets/184.png",
-   "chapters": [
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "math-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/math/chapitre_1/ressources/103757.pdf"
-      },
-      {
-       "id": "math-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/math/chapitre_1/ressources/103759.pdf"
-      },
-      {
-       "id": "math-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/math/chapitre_1/ressources/103761.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "math-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/math/chapitre_2/ressources/103763.pdf"
-      },
-      {
-       "id": "math-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/math/chapitre_2/ressources/103765.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "meca_solid",
-   "level": "technique",
-   "title": "Mécanique des solides",
-   "image": "electro-meca/cours/meca_solid/assets/",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "meca_solid-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/meca_solid/chapitre_0/ressources/103713.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "meca_solid-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/meca_solid/chapitre_1/ressources/103687.pdf"
-      },
-      {
-       "id": "meca_solid-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/meca_solid/chapitre_1/ressources/103715.pdf"
-      },
-      {
-       "id": "meca_solid-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/meca_solid/chapitre_1/ressources/103717.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "meca_solid-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103721.pdf"
-      },
-      {
-       "id": "meca_solid-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103723.pdf"
-      },
-      {
-       "id": "meca_solid-2-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103725.pdf"
-      },
-      {
-       "id": "meca_solid-2-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/meca_solid/chapitre_2/ressources/103727.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 3",
-     "resources": [
-      {
-       "id": "meca_solid-3-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103731.pdf"
-      },
-      {
-       "id": "meca_solid-3-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103733.pdf"
-      },
-      {
-       "id": "meca_solid-3-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103735.pdf"
-      },
-      {
-       "id": "meca_solid-3-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103737.pdf"
-      },
-      {
-       "id": "meca_solid-3-5",
-       "title": "Document 5",
-       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103739.pdf"
-      },
-      {
-       "id": "meca_solid-3-6",
-       "title": "Document 6",
-       "url": "electro-meca/cours/meca_solid/chapitre_3/ressources/103741.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 4",
-     "resources": [
-      {
-       "id": "meca_solid-4-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103743.pdf"
-      },
-      {
-       "id": "meca_solid-4-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103745.pdf"
-      },
-      {
-       "id": "meca_solid-4-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103747.pdf"
-      },
-      {
-       "id": "meca_solid-4-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/meca_solid/chapitre_4/ressources/103749.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 5",
-     "resources": [
-      {
-       "id": "meca_solid-5-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/meca_solid/chapitre_5/ressources/103751.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "remise_a_niveau",
-   "level": "technique",
-   "title": "Remise à niveau",
-   "image": "electro-meca/cours/remise_a_niveau/assets/175.png",
-   "chapters": [
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "remise_a_niveau-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/remise_a_niveau/chapitre_1/ressources/103877.pdf"
-      },
-      {
-       "id": "remise_a_niveau-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/remise_a_niveau/chapitre_1/ressources/103881.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "schema",
-   "level": "technique",
-   "title": "Schémas et plans",
-   "image": "electro-meca/cours/schema/assets/180.png",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "schema-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/schema/chapitre_0/ressources/103633.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "schema-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/schema/chapitre_1/ressources/103635.pdf"
-      },
-      {
-       "id": "schema-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/schema/chapitre_1/ressources/103637.pdf"
-      },
-      {
-       "id": "schema-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/schema/chapitre_1/ressources/103639.pdf"
-      },
-      {
-       "id": "schema-1-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/schema/chapitre_1/ressources/103643.pdf"
-      },
-      {
-       "id": "schema-1-5",
-       "title": "Document 5",
-       "url": "electro-meca/cours/schema/chapitre_1/ressources/103645.pdf"
-      },
-      {
-       "id": "schema-1-6",
-       "title": "Document 6",
-       "url": "electro-meca/cours/schema/chapitre_1/ressources/103649.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "schema-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/schema/chapitre_2/ressources/103653.pdf"
-      },
-      {
-       "id": "schema-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/schema/chapitre_2/ressources/124780.pdf"
-      },
-      {
-       "id": "schema-2-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/schema/chapitre_2/ressources/124838.pdf"
-      },
-      {
-       "id": "schema-2-4",
-       "title": "Document 4",
-       "url": "electro-meca/cours/schema/chapitre_2/ressources/124842.pdf"
-      },
-      {
-       "id": "schema-2-5",
-       "title": "Document 5",
-       "url": "electro-meca/cours/schema/chapitre_2/ressources/124862.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tec",
-   "level": "technique",
-   "title": "Technologie",
-   "image": "electro-meca/cours/tec/assets/186.png",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "tec-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/tec/chapitre_0/ressources/103787.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "tec-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/tec/chapitre_1/ressources/103789.pdf"
-      },
-      {
-       "id": "tec-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/tec/chapitre_1/ressources/103791.pdf"
-      },
-      {
-       "id": "tec-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/tec/chapitre_1/ressources/103793.pdf"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "theorie_de_maintenance",
-   "level": "technique",
-   "title": "Théorie de maintenance",
-   "image": "electro-meca/cours/theorie_de_maintenance/assets/",
-   "chapters": [
-    {
-     "title": "Introduction",
-     "resources": [
-      {
-       "id": "theorie_de_maintenance-0-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_0/ressources/103570.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 1",
-     "resources": [
-      {
-       "id": "theorie_de_maintenance-1-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_1/ressources/103572.pdf"
-      },
-      {
-       "id": "theorie_de_maintenance-1-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_1/ressources/103574.pdf"
-      },
-      {
-       "id": "theorie_de_maintenance-1-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_1/ressources/103576.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 2",
-     "resources": [
-      {
-       "id": "theorie_de_maintenance-2-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_2/ressources/103586.pdf"
-      },
-      {
-       "id": "theorie_de_maintenance-2-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_2/ressources/103605.pdf"
-      },
-      {
-       "id": "theorie_de_maintenance-2-3",
-       "title": "Document 3",
-       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_2/ressources/103609.pdf"
-      }
-     ]
-    },
-    {
-     "title": "Chapitre 3",
-     "resources": [
-      {
-       "id": "theorie_de_maintenance-3-1",
-       "title": "Document 1",
-       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_3/ressources/103611.pdf"
-      },
-      {
-       "id": "theorie_de_maintenance-3-2",
-       "title": "Document 2",
-       "url": "electro-meca/cours/theorie_de_maintenance/chapitre_3/ressources/112617.pdf"
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

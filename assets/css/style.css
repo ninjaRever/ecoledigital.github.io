@@ -699,9 +699,13 @@ a.chip {
   background: var(--bg);
 }
 .pop button.on::after {
-  content: "✓";
+  content: "";
   margin-left: auto;
-  color: var(--ok);
+  width: 6px;
+  height: 11px;
+  border: solid var(--ok);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) translate(-2px, -2px);
 }
 
 /* --- PWA / mobile --- */
@@ -752,9 +756,12 @@ a.chip {
   color: var(--mu);
   border-radius: 0;
 }
+.tabs a svg {
+  display: block;
+}
 .tabs a span {
-  font-size: 21px;
-  line-height: 1.1;
+  font-size: 11px;
+  line-height: 1.2;
 }
 .tabs a.on {
   color: var(--p);
@@ -1289,52 +1296,181 @@ footer {
   #pn {
     margin-right: auto;
   }
+  #of .lb,
+  #dn .lb,
+  #bk .lb {
+    display: none;
+  }
+  #bk,
   #of,
   #dn {
-    font-size: 0;
     padding: 0 12px;
   }
-  #of::before {
-    content: "📥";
-    font-size: 17px;
-  }
-  #of[data-on]::before {
-    content: "✓";
-    font-size: 17px;
-    color: var(--ok);
-  }
-  #dn::before {
-    font-size: 14px;
-    font-weight: 600;
-  }
-  #dn.o::before {
-    content: "Marquer ✓";
-  }
-  #dn:not(.o)::before {
-    content: "✓ Terminé";
-  }
-}
-@media (max-width: 720px) {
-  #of[data-on=""]::before {
-    content: "📥";
-    color: inherit;
-  }
-  #of[data-on="1"]::before {
-    content: "✓";
-    color: var(--ok);
-  }
   #bk {
-    font-size: 0;
     min-width: 44px;
-    padding: 0;
-  }
-  #bk::before {
-    content: "←";
-    font-size: 20px;
   }
 }
-@media (max-width: 360px) {
-  #dn.o::before {
-    content: "✓ Lu";
+
+/* ===== Icônes et navigation par cursus ===== */
+.i {
+  flex: none;
+  vertical-align: -0.18em;
+}
+.cs {
+  grid-template-columns: repeat(auto-fill, minmax(min(170px, 100%), 1fr));
+}
+.cu {
+  display: flex !important;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+  text-align: left;
+}
+.cu .i {
+  color: var(--lk);
+  margin-bottom: 4px;
+}
+.cu b {
+  font-size: 17px;
+}
+.cu.on {
+  border-color: var(--p);
+  box-shadow: 0 0 0 2px var(--p) inset;
+}
+.cu .cnt {
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--lk);
+}
+.cu .cnt.none {
+  color: var(--mu);
+  font-weight: 500;
+}
+.stl {
+  margin: 22px 0 10px;
+  font-size: clamp(17px, 2.6vw, 20px);
+}
+.stl .tag {
+  font-weight: 400;
+  font-size: 14px;
+  margin-left: 6px;
+}
+.gt {
+  margin: 18px 0 8px;
+  font-size: 16px;
+  color: var(--mu);
+}
+.hint {
+  color: var(--mu);
+}
+.soon {
+  opacity: 0.6;
+  border-style: dashed;
+}
+.srch {
+  margin: 14px 0 4px;
+}
+.cat > p {
+  margin: 0 0 6px;
+}
+
+/* ===== Avatars, rangs, pastilles de thème ===== */
+.dot {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid var(--bd);
+  flex: none;
+}
+.avt {
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--c);
+  color: #fff;
+  font-weight: 700;
+  line-height: 1;
+  flex: none;
+}
+.prof .avt {
+  border: 3px solid var(--card);
+  box-shadow: 0 0 0 3px var(--c);
+}
+.swt {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 3px solid var(--card);
+  background: var(--c);
+  box-shadow: 0 0 0 1px var(--bd);
+  cursor: pointer;
+  padding: 0;
+}
+.swt.on {
+  box-shadow: 0 0 0 3px var(--tx);
+}
+.rkn {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--bg);
+  font-weight: 700;
+  flex: none;
+}
+.rkn.r1 {
+  background: #fbbf24;
+  color: #422006;
+}
+.rkn.r2 {
+  background: #cbd5e1;
+  color: #1e293b;
+}
+.rkn.r3 {
+  background: #d6a273;
+  color: #3b2410;
+}
+.bdg .be {
+  color: var(--lk);
+  margin-bottom: 4px;
+}
+.bdg .lock .be {
+  color: var(--mu);
+}
+.vals .be {
+  color: var(--lk);
+}
+.tabs a svg {
+  margin-bottom: 2px;
+}
+
+@media (max-width: 720px) {
+  .cat .cs {
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    scroll-snap-type: x proximity;
+    margin-left: calc(-1 * clamp(14px, 4vw, 24px));
+    margin-right: calc(-1 * clamp(14px, 4vw, 24px));
+    padding: 2px clamp(14px, 4vw, 24px) 8px;
+    scrollbar-width: none;
+  }
+  .cat .cs::-webkit-scrollbar {
+    display: none;
+  }
+  .cat .cu {
+    flex: none;
+    width: 136px;
+    padding: 10px 12px;
+    scroll-snap-align: start;
+  }
+  .cat .cu .tag {
+    display: none;
+  }
+  .cat .cu .i {
+    margin-bottom: 0;
   }
 }

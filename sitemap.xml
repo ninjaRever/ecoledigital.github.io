@@ -1,36 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ecoledigital.github.io/</loc></url>
-<url><loc>https://ecoledigital.github.io/catalogue.html</loc></url>
-<url><loc>https://ecoledigital.github.io/apropos.html</loc></url>
-<url><loc>https://ecoledigital.github.io/exercices.html</loc></url>
-<url><loc>https://ecoledigital.github.io/forum.html</loc></url>
-<url><loc>https://ecoledigital.github.io/bibliotheque.html</loc></url>
-<url><loc>https://ecoledigital.github.io/classement.html</loc></url>
-<url><loc>https://ecoledigital.github.io/contact.html</loc></url>
-<url><loc>https://ecoledigital.github.io/connexion.html</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=algo</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=ev-mob</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=html</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=js</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=leadership</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=mobil-dev</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=programmation</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=reseau</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=web</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=anglais</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=ase</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=automatisme</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=chimie</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=cons</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=electronique</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=electrotec</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=fabrique_mecanique</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=informatique</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=math</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=meca_solid</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=remise_a_niveau</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=schema</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=tec</loc></url>
-<url><loc>https://ecoledigital.github.io/cours.html?id=theorie_de_maintenance</loc></url>
+    <url>
+        <loc>https://ecoledigital.github.io/</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/catalogue.html</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/apropos.html</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/exercices.html</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/forum.html</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/bibliotheque.html</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/classement.html</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/contact.html</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/connexion.html</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=algo</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=ev-mob</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=html</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=js</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=leadership</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=mobil-dev</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=programmation</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=reseau</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=web</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=anglais</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=ase</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=automatisme</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=chimie</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=cons</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=electronique</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=electrotec</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=fabrique_mecanique</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=informatique</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=math</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=meca_solid</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=remise_a_niveau</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=schema</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=tec</loc>
+    </url>
+    <url>
+        <loc>https://ecoledigital.github.io/cours.html?id=theorie_de_maintenance</loc>
+    </url>
 </urlset>

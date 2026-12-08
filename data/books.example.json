@@ -1,24 +1,24 @@
 [
- {
-  "id": "intro-web",
-  "title": "Titre du livre gratuit",
-  "author": "Auteur",
-  "category": "Informatique",
-  "price": 0,
-  "file": "supports/mon-livre.pdf",
-  "description": "Livre gratuit : le PDF est servi directement par le site."
- },
- {
-  "id": "guide-pro",
-  "title": "Titre du livre payant",
-  "author": "Auteur",
-  "category": "Gestion",
-  "price": 2500,
-  "price_promo": 1750,
-  "promo_level": 4,
-  "pay_url": "",
-  "pay_url_promo": "",
-  "preview": "supports/apercu-guide.pdf",
-  "description": "Payant : déposez guide-pro.pdf dans Supabase > Storage > bucket « books ». Le lien Wave est généré automatiquement avec le bon montant (pay_url optionnel pour forcer un lien précis)."
- }
+  {
+    "id": "intro-web",
+    "title": "Titre du livre gratuit",
+    "author": "Auteur",
+    "category": "Informatique",
+    "price": 0,
+    "file": "supports/mon-livre.pdf",
+    "description": "Livre gratuit : le PDF est servi directement par le site."
+  },
+  {
+    "id": "guide-pro",
+    "title": "Titre du livre payant",
+    "author": "Auteur",
+    "category": "Gestion",
+    "price": 2500,
+    "price_promo": 1750,
+    "promo_level": 4,
+    "pay_url": "",
+    "pay_url_promo": "",
+    "preview": "supports/apercu-guide.pdf",
+    "description": "Payant : déposez guide-pro.pdf dans Supabase > Storage > bucket « books ». Le lien Wave est généré automatiquement avec le bon montant (pay_url optionnel pour forcer un lien précis)."
+  }
 ]
