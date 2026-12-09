@@ -34,24 +34,28 @@ addEventListener("DOMContentLoaded", async () => {
     bind();
     return;
   }
-  const [cat, B, own, rq, done] = await Promise.all([
+  const [cat, B, own, rq, done, CU] = await Promise.all([
       catalog(),
       books(),
       owned(),
       reqs(),
       getDone(),
+      curriculum().then((x) => x.cursus),
     ]),
+    g = await gstats(u.id),
+    pl = g ? pathLabel(CU, g.p) : "",
     tot = cat.courses.flatMap((c) =>
       c.chapters.flatMap((h) => h.resources),
     ).length,
     mine = B.filter((b) => own.has(b.id)),
     pd = rq.filter((r) => r.status == "pending");
-  R.innerHTML = `<h2>Mon compte</h2><p><a class="btn o" href="profil.html">Voir / modifier mon profil public</a></p><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
-<form id="nf" class="card"><h3>Profil</h3><label for="nm">Nom affiché (forum)</label><input id="nm" value="${esc(nameOf(u))}" maxlength="60" required><label for="em">Email</label><input id="em" value="${esc(u.email)}" disabled><p><button class="btn">Enregistrer</button></p><div id="nmsg" role="alert"></div></form>
+  R.innerHTML = `<h2>Mon compte</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<div class="card"><h3>Mon profil</h3><p style="margin:0"><b>${esc(nameOf(u))}</b></p><p class="tag" style="margin:2px 0">${esc(u.email)}</p><p class="tag" style="margin:2px 0 12px">${pl ? esc(pl) : "Parcours non renseigné"}</p><a class="btn sm" href="profil.html#ef">Modifier mon profil</a></div>
 <div class="card"><h3>Ma progression</h3><div class="pg"><i style="width:${tot ? Math.round((100 * done.size) / tot) : 0}%"></i></div><p class="tag">${done.size} document${done.size > 1 ? "s" : ""} terminé${done.size > 1 ? "s" : ""} sur ${tot}</p><a class="btn sm" href="catalogue.html">Continuer mes cours</a></div>
 <div class="card"><h3>Ma bibliothèque</h3>${mine.map((b) => `<div class="res"><span class="t">${esc(b.title)}</span><a class="btn sm" href="lire.html?book=${esc(b.id)}">Lire</a></div>`).join("") || '<p class="tag">Aucun livre payant débloqué.</p>'}${pd.map((r) => `<div class="res"><span class="t">${esc((B.find((b) => b.id == r.book_id) || {}).title || r.book_id)}</span><span class="badge pa">Paiement en vérification</span></div>`).join("")}</div>
 ${pf("Changer de mot de passe")}
-<div class="card"><h3>Sessions</h3><p class="tag">Vous restez connecté sur cet appareil jusqu’à la déconnexion.</p><p><button class="btn o" id="lo2">Se déconnecter</button></p>${sb ? '<p><button class="btn o" id="lo3">Se déconnecter de tous les appareils</button></p>' : ""}</div></div>`;
+<div class="card"><h3>Sessions</h3><p class="tag">Vous restez connecté sur cet appareil jusqu’à la déconnexion.</p><p><button class="btn o" id="lo2">Se déconnecter</button></p>${sb ? '<p><button class="btn o" id="lo3">Se déconnecter de tous les appareils</button></p>' : ""}</div>
+<div class="card"><h3>Supprimer mon compte</h3><p class="tag">Efface définitivement votre profil, votre progression, vos demandes d’achat et vos messages du forum. Cette action est irréversible.</p><p><button class="btn o" id="del" style="color:#dc2626;border-color:#dc2626">Supprimer mon compte</button></p></div></div>`;
   bind();
   $("#lo2").onclick = logout;
   if (sb)
@@ -59,16 +63,22 @@ ${pf("Changer de mot de passe")}
       await sb.auth.signOut({ scope: "global" });
       location.href = "index.html";
     };
-  $("#nf").onsubmit = async (e) => {
-    e.preventDefault();
-    const v = $("#nm").value.trim(),
-      m = $("#nmsg");
+  $("#del").onclick = async () => {
+    if (
+      !confirm(
+        "Supprimer définitivement votre compte ? Votre profil, votre progression, vos demandes et vos messages du forum seront effacés. Cette action est irréversible.",
+      )
+    )
+      return;
     if (sb) {
-      await sb.auth.updateUser({ data: { full_name: v } });
-      await sb.from("profiles").update({ name: v }).eq("id", u.id);
-    } else LS("ed_user", { ...u, name: v });
-    m.className = "msg ok";
-    m.textContent = "Profil mis à jour.";
-    layout();
+      const r = await sb.rpc("delete_account");
+      if (r.error) {
+        toast("Suppression impossible : contactez-nous");
+        return;
+      }
+      await sb.auth.signOut({ scope: "local" });
+    } else
+      ["ed_user", "ed_g", "ed_path"].forEach((k) => localStorage.removeItem(k));
+    location.href = "index.html";
   };
 });

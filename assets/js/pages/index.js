@@ -16,7 +16,7 @@ async function dash() {
     op = ts
       .filter((t) => !t.solved && !hr.has(t.id) && t.user_id != me.id)
       .slice(0, 3);
-  D.innerHTML = `<div class="card"><h2 style="margin-top:0">Bonjour ${esc(nameOf(me))} </h2><div class="row"><b>${ic("star", 16)} ${x} XP</b><span>${ic("zap", 16)} ${g.p.streak} jour${g.p.streak > 1 ? "s" : ""} de suite</span><span class="tag">Niveau ${L} · ${titleOf(L)}</span></div><div class="pg"><i style="width:${Math.round((100 * (x - a)) / (b - a))}%"></i></div><div class="cta"><a class="btn" href="exercices.html">Défi du jour</a><a class="btn o" href="catalogue.html">Continuer à apprendre</a></div>${op.length ? `<h3>Aidez un camarade (+5 XP)</h3>${op.map((t) => `<a class="card tp" href="forum.html?t=${t.id}"><b>${esc(t.title)}</b></a>`).join("")}` : ""}</div>`;
+  D.innerHTML = `<div class="card"><h2 style="margin-top:0">Bonjour ${esc(nameOf(me))} </h2><div class="row"><b>${ic("star", 16)} ${x} XP</b><span>${ic("zap", 16)} ${g.p.streak} jour${g.p.streak > 1 ? "s" : ""} de suite</span><span class="tag">Niveau ${L} · ${titleOf(L)}</span></div><div class="pg"><i style="width:${Math.round((100 * (x - a)) / (b - a))}%"></i></div><div class="cta"><a class="btn" href="exercices.html">Défi du jour</a><a class="btn o" href="catalogue.html">Mes cours</a></div>${op.length ? `<h3>Aidez un camarade (+5 XP)</h3>${op.map((t) => `<a class="card tp" href="forum.html?t=${t.id}"><b>${esc(t.title)}</b></a>`).join("")}` : ""}</div>`;
 }
 addEventListener("DOMContentLoaded", async () => {
   const d = await catalog();

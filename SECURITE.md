@@ -12,6 +12,8 @@ Le site est statique : tout ce qui est visible dans le navigateur est public (y 
 - Forum : le nom d'auteur est imposé par le serveur ; modification limitée aux colonnes utiles ; plafonds d'envoi par utilisateur ; formulaires publics plafonnés (anti-inondation) + champ piège anti-robot.
 - Navigateur : politique CSP (scripts limités aux fichiers du site et aux 2 bibliothèques exactes), contenu échappé à l'affichage, redirections de connexion validées, anti-intégration dans une iframe.
 
+- Données personnelles : informations privées (nom complet, établissement, ville) dans une table séparée, lisible seulement par le titulaire et les administrateurs ; suppression du compte en un clic (fonction `delete_account`).
+
 ## Avant d'ouvrir au public
 
 1. Exécuter `setup.sql` **avant** de publier le site.

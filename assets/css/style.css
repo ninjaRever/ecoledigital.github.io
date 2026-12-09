@@ -1474,3 +1474,59 @@ footer {
     margin-bottom: 0;
   }
 }
+
+/* ===== Formulaires d'inscription et de profil ===== */
+.box.wide {
+  max-width: 560px;
+}
+.fs {
+  margin: 20px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--bd);
+  font-size: 16px;
+}
+.fs .tag {
+  font-weight: 400;
+  font-size: 13px;
+}
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+@media (max-width: 480px) {
+  .two {
+    grid-template-columns: 1fr;
+  }
+}
+.chk {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-weight: 400;
+  margin: 14px 0;
+}
+.chk input {
+  width: 20px;
+  height: 20px;
+  min-height: 0;
+  margin-top: 2px;
+  flex: none;
+}
+select {
+  width: 100%;
+}
+.legal h2 {
+  margin-top: 26px;
+}
+.legal p,
+.legal li {
+  max-width: 72ch;
+}
+.legal ul {
+  padding-left: 20px;
+}
+.legal .upd {
+  color: var(--mu);
+  font-size: 14px;
+}

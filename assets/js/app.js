@@ -27,7 +27,10 @@ const getUser = async () =>
       : LS("ed_user");
 const nameOf = (u) =>
   u
-    ? u.user_metadata?.full_name || u.name || (u.email || "").split("@")[0]
+    ? u.user_metadata?.display_name ||
+      u.user_metadata?.full_name ||
+      u.name ||
+      (u.email || "").split("@")[0]
     : "";
 const safeNext = (n) =>
   /^[\w-]+\.html(\?[\w=&%.\-]*)?$/.test(n || "") ? n : "";
@@ -184,7 +187,7 @@ async function layout() {
     )
     .join("");
   $("#ftr").innerHTML =
-    `<div class="w fg"><div class="fb"><a class="logo" href="index.html"><img src="image/logo.jpg" alt=""><span>EcoleDigitale</span></a><p class="tag">Cours, exercices, entraide et bibliothèque pour les étudiants.</p>${soc ? `<div class="soc">${soc}</div>` : ""}<p><button class="chip" id="inst" hidden>Installer l’application</button><span class="tag" id="ios" hidden>Pour installer : bouton Partager, puis « Sur l’écran d’accueil ».</span></p></div><div><h4>Apprendre</h4><a href="catalogue.html">Cours</a><a href="exercices.html">S’exercer</a><a href="forum.html">Forum</a><a href="bibliotheque.html">Bibliothèque</a><a href="classement.html">Classement</a></div><div><h4>EcoleDigitale</h4><a href="apropos.html">À propos</a><a href="contact.html">Contact</a>${u ? '<a href="profil.html">Mon profil</a>' : '<a href="connexion.html?mode=signup">Créer un compte</a>'}<span id="fa"></span></div></div><div class="w fl">© ${new Date().getFullYear()} EcoleDigitale — Tous droits réservés.</div>`;
+    `<div class="w fg"><div class="fb"><a class="logo" href="index.html"><img src="image/logo.jpg" alt=""><span>EcoleDigitale</span></a><p class="tag">Cours, exercices, entraide et bibliothèque pour les étudiants.</p>${soc ? `<div class="soc">${soc}</div>` : ""}<p><button class="chip" id="inst" hidden>Installer l’application</button><span class="tag" id="ios" hidden>Pour installer : bouton Partager, puis « Sur l’écran d’accueil ».</span></p></div><div><h4>Apprendre</h4><a href="catalogue.html">Cours</a><a href="exercices.html">S’exercer</a><a href="forum.html">Forum</a><a href="bibliotheque.html">Bibliothèque</a><a href="classement.html">Classement</a></div><div><h4>EcoleDigitale</h4><a href="apropos.html">À propos</a><a href="contact.html">Contact</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d’utilisation</a>${u ? '<a href="profil.html">Mon profil</a>' : '<a href="connexion.html?mode=signup">Créer un compte</a>'}<span id="fa"></span></div></div><div class="w fl">© ${new Date().getFullYear()} EcoleDigitale — Tous droits réservés.</div>`;
   const TB = [
     ["catalogue.html", "book-open", "Cours"],
     ["exercices.html", "target", "S’exercer"],
@@ -477,6 +480,11 @@ async function gstats(uid) {
       xp: g.xp,
       streak: g.streak,
       best_streak: g.bs,
+      cursus: u.cursus || null,
+      track: u.track || null,
+      level: u.level || null,
+      serie: u.serie || null,
+      created_at: u.created_at || null,
     },
     s: { ...n, xp: g.xp, bs: g.bs },
   };
@@ -537,6 +545,7 @@ async function gamHeader(u) {
   }
   const g = await gstats(u.id);
   if (!g) return;
+  if (g.p.cursus && !localStorage.getItem("ed_path")) savePath(g.p);
   const c = $("#chip");
   if (c) {
     c.hidden = false;
@@ -674,4 +683,106 @@ const AVC = [
 const av = (a, n, s = 40) => {
   const i = /^c[0-7]$/.test(a || "") ? +a[1] : 0;
   return `<span class="avt" style="--c:${AVC[i]};width:${s}px;height:${s}px;font-size:${Math.round(s * 0.42)}px" aria-hidden="true">${esc((n || "?").trim().charAt(0).toUpperCase())}</span>`;
+};
+
+// --- sélecteur de parcours partagé (inscription + profil) : cursus > filière > classe > série ---
+const pathHTML = (p) =>
+  `<label for="${p}c">Cursus</label><select id="${p}c"></select><div id="${p}tw" hidden><label for="${p}t">Filière</label><select id="${p}t"></select></div><div id="${p}lw" hidden><label for="${p}l">Classe / année</label><select id="${p}l"></select></div><div id="${p}sw" hidden><label for="${p}s">Série <span class="tag">(facultatif)</span></label><select id="${p}s"></select></div>`;
+function pathBind(p, C, v = {}) {
+  const g = (k) => document.getElementById(p + k),
+    opt = (a, ph) =>
+      `<option value="">${ph}</option>` +
+      a
+        .map((x) => `<option value="${esc(x.id)}">${esc(x.label)}</option>`)
+        .join(""),
+    cu = () => C.find((x) => x.id == g("c").value);
+  g("c").innerHTML =
+    opt(C, "Choisir…") +
+    '<option value="autre">Autre / hors système scolaire</option>';
+  const upd = () => {
+    const x = cu(),
+      tr = x && x.tracks,
+      lv = x && x.levels;
+    g("tw").hidden = !tr;
+    g("lw").hidden = !lv;
+    if (tr) {
+      const k = g("t").value;
+      g("t").innerHTML = opt(x.tracks, "Choisir…");
+      g("t").value = x.tracks.some((t) => t.id == k)
+        ? k
+        : x.tracks.length == 1
+          ? x.tracks[0].id
+          : "";
+    }
+    if (lv) {
+      const k = g("l").value;
+      g("l").innerHTML = opt(x.levels, "Choisir…");
+      g("l").value = x.levels.some((l) => l.id == k) ? k : "";
+    }
+    const l = lv && x.levels.find((l) => l.id == g("l").value);
+    g("sw").hidden = !(l && l.series);
+    if (l && l.series) {
+      const k = g("s").value;
+      g("s").innerHTML = opt(x.series, "Je ne sais pas / toutes");
+      g("s").value = x.series.some((s) => s.id == k) ? k : "";
+    } else g("s").value = "";
+  };
+  g("c").onchange = () => {
+    g("t").value = "";
+    g("l").value = "";
+    upd();
+  };
+  g("l").onchange = upd;
+  g("c").value = v.cursus || "";
+  upd();
+  if (v.track) g("t").value = v.track;
+  if (v.level) {
+    g("l").value = v.level;
+    upd();
+  }
+  if (v.serie) g("s").value = v.serie;
+}
+const pathVal = (p) => {
+  const g = (k) => document.getElementById(p + k);
+  return {
+    cursus: g("c").value || null,
+    track: g("tw").hidden ? null : g("t").value || null,
+    level: g("lw").hidden ? null : g("l").value || null,
+    serie: g("sw").hidden ? null : g("s").value || null,
+  };
+};
+const pathCheck = (C, v) => {
+  const x = C.find((c) => c.id == v.cursus);
+  if (!v.cursus) return "Choisissez votre cursus.";
+  if (x && x.tracks && !v.track) return "Choisissez votre filière.";
+  if (x && x.levels && !v.level)
+    return "Choisissez votre classe ou votre année.";
+  return "";
+};
+const pathLabel = (C, v) => {
+  const x = C.find((y) => y.id == (v && v.cursus));
+  if (!x) return v && v.cursus == "autre" ? "Autre" : "";
+  const lb = (a, i) => ((a || []).find((y) => y.id == i) || {}).label;
+  return [
+    x.label,
+    lb(x.tracks, v.track),
+    lb(x.levels, v.level),
+    lb(x.series, v.serie),
+  ]
+    .filter(Boolean)
+    .join(" › ");
+};
+const savePath = (v) => {
+  try {
+    if (v && v.cursus && v.cursus != "autre")
+      localStorage.setItem(
+        "ed_path",
+        JSON.stringify({
+          c: v.cursus,
+          t: v.track || "",
+          l: v.level || "",
+          s: v.serie || "",
+        }),
+      );
+  } catch (e) {}
 };

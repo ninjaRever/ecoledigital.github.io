@@ -440,7 +440,8 @@ addEventListener("DOMContentLoaded", async () => {
     };
   }
   async function us() {
-    const u = (await rp("admin_users")) || [];
+    const u = (await rp("admin_users")) || [],
+      CU = (await curriculum()).cursus;
     ab.innerHTML = `<input id="uf" placeholder="Rechercher (nom, email)" aria-label="Recherche"><div id="ul"></div>`;
     const d = () => {
       const q = $("#uf").value.toLowerCase();
@@ -448,11 +449,14 @@ addEventListener("DOMContentLoaded", async () => {
         `<p class="tag">${u.length} membres</p>` +
         u
           .filter((x) =>
-            ((x.name || "") + " " + (x.email || "")).toLowerCase().includes(q),
+            [x.name, x.full_name, x.email, x.school, x.city, pathLabel(CU, x)]
+              .join(" ")
+              .toLowerCase()
+              .includes(q),
           )
           .map(
             (x) =>
-              `<a class="card rk" href="profil.html?u=${x.id}" target="_blank" rel="noopener"><span style="margin-right:auto"><b>${esc(x.name)}</b><div class="tag">${esc(x.email)} · inscrit ${fmt(x.created_at)}${x.last_sign_in_at ? " · vu " + fmt(x.last_sign_in_at) : ""}</div></span><b>${x.xp} XP · Niv. ${lvl(x.xp)}</b></a>`,
+              `<a class="card rk" href="profil.html?u=${x.id}" target="_blank" rel="noopener"><span style="margin-right:auto"><b>${esc(x.full_name || x.name)}</b>${x.full_name && x.full_name != x.name ? ` <span class="tag">(${esc(x.name)})</span>` : ""}<div class="tag">${esc(x.email)} · ${esc(pathLabel(CU, x) || "parcours non renseigné")}${x.school ? " · " + esc(x.school) : ""}${x.city ? " · " + esc(x.city) : ""} · inscrit ${fmt(x.created_at)}${x.last_sign_in_at ? " · vu " + fmt(x.last_sign_in_at) : ""}</div></span><b>${x.xp} XP · Niv. ${lvl(x.xp)}</b></a>`,
           )
           .join("");
     };

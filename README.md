@@ -40,3 +40,10 @@ Lisez `SECURITE.md` (checklist avant ouverture, protections en place, limites co
 - **`data/catalog.json`** : chaque cours porte un champ `where` qui dit où il apparaît, par exemple `"where":[{"cursus":"lycee","level":"tle","serie":"s1"}]` ou `[{"cursus":"universite","track":"ida","level":"l1"}]`. Sans `level` (ou `serie`), le cours est « commun à toutes les années » de la filière. Un cours peut avoir plusieurs entrées `where`.
 - Les niveaux vides affichent « Les cours arrivent bientôt » avec un bouton **Demander ce cours** : les demandes arrivent dans vos messages (panneau d'administration), ce qui vous indique quels cours publier en premier.
 - **Questions d'exercice** : le fichier `questions-ida.json` (fourni à part, à ne PAS mettre dans le dépôt car il contient les réponses) s'importe depuis l'administration > Questions > Importer (JSON).
+
+## 7. Inscription, profils et données personnelles
+
+- L'inscription demande : prénom, nom, nom affiché, email, mot de passe, **parcours** (cursus, filière, classe, série) et, en option, établissement et ville. Il faut accepter les conditions (`conditions.html`) et la politique de confidentialité (`confidentialite.html`) : **faites relire ces deux textes** avant publication.
+- Public : nom affiché, avatar, bio, parcours, points, badges. Privé (vous + équipe) : nom complet, établissement, ville (table `profile_private`).
+- Chacun modifie son profil depuis `profil.html` et peut supprimer son compte (Paramètres). L'administration > Membres montre le parcours, l'établissement et la ville de chaque inscrit.
+- Après mise à jour, **rejouez `supabase/setup.sql`** (nouvelles colonnes et table `profile_private`, fonction `delete_account`).

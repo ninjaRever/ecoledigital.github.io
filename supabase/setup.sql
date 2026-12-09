@@ -219,3 +219,35 @@ drop trigger if exists g_newsletter on public.newsletter;create trigger g_newsle
 drop trigger if exists g_topics on public.topics;create trigger g_topics before insert on public.topics for each row execute function public.rate_guard('user','10','1 hour');
 drop trigger if exists g_replies on public.replies;create trigger g_replies before insert on public.replies for each row execute function public.rate_guard('user','40','1 hour');
 drop trigger if exists g_requests on public.purchase_requests;create trigger g_requests before insert on public.purchase_requests for each row execute function public.rate_guard('user','10','1 day');
+
+-- ===== Profil étendu : parcours (public) + informations privées =====
+alter table public.profiles add column if not exists cursus text,add column if not exists track text,add column if not exists level text,add column if not exists serie text;
+alter table public.profiles drop constraint if exists profiles_path_len;
+alter table public.profiles add constraint profiles_path_len check(char_length(coalesce(cursus,''))<=20 and char_length(coalesce(track,''))<=30 and char_length(coalesce(level,''))<=20 and char_length(coalesce(serie,''))<=20);
+grant update(name,bio,avatar,cursus,track,level,serie) on public.profiles to authenticated;
+create table if not exists public.profile_private(id uuid primary key references auth.users on delete cascade,full_name text check(char_length(full_name)<=120),school text check(char_length(school)<=120),city text check(char_length(city)<=80),consent_at timestamptz,updated_at timestamptz default now());
+alter table public.profile_private enable row level security;
+drop policy if exists "privé: le mien" on public.profile_private;
+create policy "privé: le mien" on public.profile_private for all using(auth.uid()=id) with check(auth.uid()=id);
+drop policy if exists "privé: admin lit" on public.profile_private;
+create policy "privé: admin lit" on public.profile_private for select using(public.is_admin());
+revoke all on public.profile_private from anon;
+-- À l'inscription, le site transmet le parcours et les infos facultatives : le serveur les range (valeurs tronquées, jamais de rejet)
+create or replace function public.new_user() returns trigger language plpgsql security definer set search_path=public as $$
+declare m jsonb:=coalesce(new.raw_user_meta_data,'{}'::jsonb);
+begin
+ insert into public.profiles(id,name,cursus,track,level,serie) values(new.id,
+  left(coalesce(nullif(m->>'display_name',''),nullif(m->>'full_name',''),split_part(new.email,'@',1)),60),
+  nullif(left(m->>'cursus',20),''),nullif(left(m->>'track',30),''),nullif(left(m->>'level',20),''),nullif(left(m->>'serie',20),'')) on conflict do nothing;
+ insert into public.profile_private(id,full_name,school,city,consent_at) values(new.id,
+  nullif(left(m->>'full_name',120),''),nullif(left(m->>'school',120),''),nullif(left(m->>'city',80),''),case when m->>'consent'='1' then now() end) on conflict do nothing;
+ return new;end $$;
+-- Suppression du compte par l'utilisateur (efface profil, progression, demandes, messages du forum)
+create or replace function public.delete_account() returns void language plpgsql security definer set search_path=public as $$ begin
+ if auth.uid() is null then raise exception 'non connecté';end if;
+ delete from auth.users where id=auth.uid();end $$;
+revoke execute on function public.delete_account() from public,anon;grant execute on function public.delete_account() to authenticated;
+-- Liste des membres pour l'administration (avec parcours et infos privées)
+drop function if exists public.admin_users();
+create or replace function public.admin_users() returns table(id uuid,email text,name text,full_name text,cursus text,track text,level text,serie text,school text,city text,xp int,created_at timestamptz,last_sign_in_at timestamptz) language sql stable security definer set search_path=public as $$ select p.id,u.email::text,p.name,pp.full_name,p.cursus,p.track,p.level,p.serie,pp.school,pp.city,p.xp,u.created_at,u.last_sign_in_at from public.profiles p join auth.users u on u.id=p.id left join public.profile_private pp on pp.id=p.id where public.is_admin() order by u.created_at desc limit 500 $$;
+revoke execute on function public.admin_users() from public,anon;grant execute on function public.admin_users() to authenticated;
